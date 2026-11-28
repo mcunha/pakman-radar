@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [python-poetry-preview.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/python-poetry-preview.json)
-* [autocorrect.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/autocorrect.json)
 * [python-poetry.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/python-poetry.json)
-* [weasel-dev.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/weasel-dev.json)
+* [simpread-sync.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/simpread-sync.json)
 * [calibre.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/calibre.json)
 * [go-cqhttp-nightly.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/go-cqhttp-nightly.json)
 * [go-cqhttp.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/go-cqhttp.json)
-* [simpread-sync.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/simpread-sync.json)
+* [python-poetry-preview.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/python-poetry-preview.json)
+* [weasel-dev.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/weasel-dev.json)
+* [autocorrect.json](https://github.com/j1g5awi/scoop-jigsaw/blob/master/bucket/autocorrect.json)

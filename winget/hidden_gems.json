@@ -90,7 +90,7 @@
         "winget-repo"
       ],
       "last_checked": "2026-06-26T22:49:02Z",
-      "pushed_at": "2026-11-22T09:55:05Z",
+      "pushed_at": "2026-11-28T17:59:45Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -183,22 +183,22 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-11-28T11:57:03Z",
+    "generated_at": "2026-11-28T20:17:08Z",
     "count": 2,
     "global_metrics": {
-      "total_runs": 2496,
-      "total_run_time_seconds": 43762.981798172,
-      "total_repo_updates": 83134,
+      "total_runs": 2497,
+      "total_run_time_seconds": 43774.45339202881,
+      "total_repo_updates": 83166,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
       "total_evictions": 96,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.2244563102722168,
-      "last_run_update_time": 11.541464805603027,
+      "last_run_discover_time": 1.2252812385559082,
+      "last_run_update_time": 10.232567310333252,
       "ecosystem_reliability": 100.0,
-      "cache_size_mb": 0.8976268768310547,
+      "cache_size_mb": 0.8981657028198242,
       "total_unique_recipes": 1873,
       "auto_update_percentage": 0.0,
       "official_recipes": 4970,
