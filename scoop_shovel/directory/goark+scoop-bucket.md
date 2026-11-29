@@ -9,8 +9,8 @@
 
 ## 📦 Recipes (6)
 * [gpgpdump.json](https://github.com/goark/scoop-bucket/blob/master/bucket/gpgpdump.json)
+* [ml.json](https://github.com/goark/scoop-bucket/blob/master/bucket/ml.json)
 * [depm.json](https://github.com/goark/scoop-bucket/blob/master/bucket/depm.json)
 * [toolbox.json](https://github.com/goark/scoop-bucket/blob/master/bucket/toolbox.json)
-* [gpt-cli.json](https://github.com/goark/scoop-bucket/blob/master/bucket/gpt-cli.json)
 * [gnkf.json](https://github.com/goark/scoop-bucket/blob/master/bucket/gnkf.json)
-* [ml.json](https://github.com/goark/scoop-bucket/blob/master/bucket/ml.json)
+* [gpt-cli.json](https://github.com/goark/scoop-bucket/blob/master/bucket/gpt-cli.json)
