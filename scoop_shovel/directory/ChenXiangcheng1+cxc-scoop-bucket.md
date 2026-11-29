@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [wechat-devtools.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/wechat-devtools.json)
-* [nacos2-service.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/nacos2-service.json)
 * [ftnn.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/ftnn.json)
-* [mpv-lazy.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/mpv-lazy.json)
+* [nacos2-service.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/nacos2-service.json)
 * [postman9.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/postman9.json)
+* [wechat-devtools.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/wechat-devtools.json)
+* [piclist.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/piclist.json)
 * [bilibili-livehime.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/bilibili-livehime.json)
 * [navicat.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/navicat.json)
-* [piclist.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/piclist.json)
+* [mpv-lazy.json](https://github.com/ChenXiangcheng1/cxc-scoop-bucket/blob/main/bucket/mpv-lazy.json)
