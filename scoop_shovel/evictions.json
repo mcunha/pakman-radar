@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "Cheviiot/Sphera",
-      "evicted_at": "2026-08-30T23:34:13Z"
-    },
-    {
       "full_name": "hashdashme/ScoopBucket",
       "evicted_at": "2026-09-02T14:33:02Z"
     },
@@ -178,29 +174,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-11-28T20:16:51Z",
-    "count": 44,
+    "generated_at": "2026-11-29T01:22:32Z",
+    "count": 43,
     "global_metrics": {
-      "total_runs": 2497,
-      "total_run_time_seconds": 356704.2584657669,
-      "total_repo_updates": 169452,
-      "previous_total_buckets": 2015,
-      "previous_total_recipes": 145061,
-      "bucket_velocity": 8,
-      "recipe_velocity": 11,
+      "total_runs": 2498,
+      "total_run_time_seconds": 356718.75549316406,
+      "total_repo_updates": 169528,
+      "previous_total_buckets": 2024,
+      "previous_total_recipes": 145086,
+      "bucket_velocity": 9,
+      "recipe_velocity": 25,
       "total_evictions": 92,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.7749783992767334,
-      "last_run_update_time": 169.83858180046082,
+      "last_run_discover_time": 2.37221097946167,
+      "last_run_update_time": 11.360830783843994,
       "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.221094131469727,
-      "total_unique_recipes": 33426,
-      "auto_update_percentage": 85.54,
+      "cache_size_mb": 11.227628707885742,
+      "total_unique_recipes": 33451,
+      "auto_update_percentage": 85.55,
       "official_recipes": 65247,
-      "community_recipes": 79814,
-      "stale_buckets": 513,
+      "community_recipes": 79839,
+      "stale_buckets": 514,
       "shovel_buckets": 25,
-      "scoop_buckets": 1990
+      "scoop_buckets": 1999
     }
   }
 }
