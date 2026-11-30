@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [tf-project.json](https://github.com/release-art/scoop-bucket/blob/main/bucket/tf-project.json)
 * [proof-pdf.json](https://github.com/release-art/scoop-bucket/blob/main/bucket/proof-pdf.json)
+* [tf-project.json](https://github.com/release-art/scoop-bucket/blob/main/bucket/tf-project.json)
