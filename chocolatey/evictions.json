@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "hashdashme/ScoopBucket",
-      "evicted_at": "2026-09-02T14:33:02Z"
-    },
-    {
       "full_name": "yunicopy/scoop-bucket",
       "evicted_at": "2026-09-04T18:28:55Z"
     },
@@ -182,20 +178,20 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-01T11:56:10Z",
-    "count": 45,
+    "generated_at": "2026-12-02T10:59:49Z",
+    "count": 44,
     "global_metrics": {
-      "total_runs": 2504,
-      "total_run_time_seconds": 8915.81235742569,
-      "total_repo_updates": 150199,
+      "total_runs": 2505,
+      "total_run_time_seconds": 8919.972754240036,
+      "total_repo_updates": 150258,
       "previous_total_buckets": 226,
       "previous_total_recipes": 3327,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
       "total_evictions": 96,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.35629844665527344,
-      "last_run_update_time": 2.5647215843200684,
+      "last_run_discover_time": 2.021291971206665,
+      "last_run_update_time": 2.1077659130096436,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.8542375564575195,
       "total_unique_recipes": 2930,
