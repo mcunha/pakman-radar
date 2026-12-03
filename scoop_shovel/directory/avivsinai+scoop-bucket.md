@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
-* [bitbucket-cli.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/bitbucket-cli.json)
-* [yoetz.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/yoetz.json)
-* [jk.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/jk.json)
-* [amq.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/amq.json)
-* [shaon.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/shaon.json)
 * [sabx.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/sabx.json)
+* [bitbucket-cli.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/bitbucket-cli.json)
+* [shaon.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/shaon.json)
+* [amq.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/amq.json)
+* [jk.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/jk.json)
+* [yoetz.json](https://github.com/avivsinai/scoop-bucket/blob/main/bucket/yoetz.json)

@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [installua.json](https://github.com/idleberg/bucket/blob/main/bucket/installua.json)
 * [hashman.json](https://github.com/idleberg/bucket/blob/main/bucket/hashman.json)
-* [ardent.json](https://github.com/idleberg/bucket/blob/main/bucket/ardent.json)
 * [krampus.json](https://github.com/idleberg/bucket/blob/main/bucket/krampus.json)
 * [rinse-m8.json](https://github.com/idleberg/bucket/blob/main/bucket/rinse-m8.json)
+* [ardent.json](https://github.com/idleberg/bucket/blob/main/bucket/ardent.json)
+* [installua.json](https://github.com/idleberg/bucket/blob/main/bucket/installua.json)
