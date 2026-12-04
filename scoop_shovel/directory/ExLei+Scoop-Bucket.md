@@ -1,0 +1,47 @@
+# ExLei/Scoop-Bucket
+
+* **Repository:** [https://github.com/ExLei/Scoop-Bucket](https://github.com/ExLei/Scoop-Bucket)
+* **Score:** 1.0
+* **Auto-Update:** 97%
+
+
+
+
+## 📦 Recipes (37)
+* [zerx.FluxDown.Preview.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/zerx.FluxDown.Preview.json)
+* [mosheng1.QuickClipboard.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/mosheng1.QuickClipboard.json)
+* [Rayburst.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Rayburst.json)
+* [dyang886.Game.Cheats.Manager.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/dyang886.Game.Cheats.Manager.json)
+* [Tencent.QQ.NT.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Tencent.QQ.NT.json)
+* [StarlightGUI.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/StarlightGUI.json)
+* [Readest.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Readest.json)
+* [mosheng1.QcClip.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/mosheng1.QcClip.json)
+* [ExHyperV.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/ExHyperV.json)
+* [disktree.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/disktree.json)
+* [Bili23-Downloader.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Bili23-Downloader.json)
+* [optimizerDuck.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/optimizerDuck.json)
+* [RogueCleaner.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/RogueCleaner.json)
+* [HMCL.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/HMCL.json)
+* [ADrive.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/ADrive.json)
+* [Quark.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Quark.json)
+* [WattToolkit.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/WattToolkit.json)
+* [XDown.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/XDown.json)
+* [zerx.FluxDown-CLI.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/zerx.FluxDown-CLI.json)
+* [PCL2-CE.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/PCL2-CE.json)
+* [BootICE.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/BootICE.json)
+* [zerx.FluxDown.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/zerx.FluxDown.json)
+* [mosheng1.CitePix.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/mosheng1.CitePix.json)
+* [TaskExplorer.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/TaskExplorer.json)
+* [ContextMenuManagerPlus.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/ContextMenuManagerPlus.json)
+* [CodexPlusPlus.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/CodexPlusPlus.json)
+* [PDF24-Creator.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/PDF24-Creator.json)
+* [Papilot.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Papilot.json)
+* [Mpv-Lazy.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Mpv-Lazy.json)
+* [123Pan.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/123Pan.json)
+* [Tencent.Weixin.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Tencent.Weixin.json)
+* [dyang886.Game.Save.Manager.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/dyang886.Game.Save.Manager.json)
+* [tbtool.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/tbtool.json)
+* [HEU-KMS-Activator.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/HEU-KMS-Activator.json)
+* [Velotype.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Velotype.json)
+* [FFmpegFreeUI.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/FFmpegFreeUI.json)
+* [Zed-i18n.json](https://github.com/ExLei/Scoop-Bucket/blob/main/bucket/Zed-i18n.json)

@@ -8,12 +8,12 @@
 
 
 ## 📦 Recipes (9)
-* [bluelife-keyfreeze.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/bluelife-keyfreeze.json)
-* [sizer.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/sizer.json)
-* [windows-update-blocker.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/windows-update-blocker.json)
-* [kikoplay.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/kikoplay.json)
-* [java-airplay.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/java-airplay.json)
 * [goldendict-ng.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/goldendict-ng.json)
-* [piliplus.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/piliplus.json)
 * [cherry-studio-unpacked.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/cherry-studio-unpacked.json)
+* [kikoplay.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/kikoplay.json)
+* [sizer.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/sizer.json)
+* [bluelife-keyfreeze.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/bluelife-keyfreeze.json)
 * [sarasa-mono-sc-nerd-font.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/sarasa-mono-sc-nerd-font.json)
+* [piliplus.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/piliplus.json)
+* [windows-update-blocker.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/windows-update-blocker.json)
+* [java-airplay.json](https://github.com/NekoAria/scoop-neko/blob/master/bucket/java-airplay.json)
