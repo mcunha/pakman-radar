@@ -8,12 +8,12 @@
 
 
 ## 📦 Recipes (9)
-* [Zen-Desktop.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/Zen-Desktop.json)
 * [JackboxUtility.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/JackboxUtility.json)
+* [Zen-Desktop.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/Zen-Desktop.json)
+* [SimulationCraft.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/SimulationCraft.json)
+* [bin.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/bin.json)
+* [AITrack.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/AITrack.json)
+* [ss.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/ss.json)
 * [DLSS-Swapper.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/DLSS-Swapper.json)
 * [GoBorderless.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/GoBorderless.json)
-* [SimulationCraft.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/SimulationCraft.json)
-* [AITrack.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/AITrack.json)
-* [bin.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/bin.json)
-* [ss.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/ss.json)
 * [GP-Save-Converter.json](https://github.com/Virakal/ScoopBucket/blob/master/bucket/GP-Save-Converter.json)
