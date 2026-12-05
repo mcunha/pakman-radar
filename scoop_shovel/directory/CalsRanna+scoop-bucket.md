@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [journal.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/journal.json)
-* [tapster.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/tapster.json)
-* [code-proxy.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/code-proxy.json)
 * [flit.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/flit.json)
+* [tapster.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/tapster.json)
+* [journal.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/journal.json)
 * [bump.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/bump.json)
+* [code-proxy.json](https://github.com/CalsRanna/scoop-bucket/blob/main/bucket/code-proxy.json)

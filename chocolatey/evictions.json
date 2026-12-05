@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "dotdraw/scoop-bucket",
-      "evicted_at": "2026-09-06T11:03:44Z"
-    },
-    {
       "full_name": "EmbrasureAI/scoop-bucket",
       "evicted_at": "2026-09-09T04:50:12Z"
     },
@@ -171,30 +167,34 @@
     {
       "full_name": "shandilyaswagat/dynamic-ledge-windows-releases",
       "evicted_at": "2026-12-03T13:34:30Z"
+    },
+    {
+      "full_name": "benny-cz/scoop-bucket",
+      "evicted_at": "2026-12-05T18:07:01Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-05T09:12:47Z",
+    "generated_at": "2026-12-05T18:07:11Z",
     "count": 43,
     "global_metrics": {
-      "total_runs": 2510,
-      "total_run_time_seconds": 8941.051840782166,
-      "total_repo_updates": 150553,
+      "total_runs": 2511,
+      "total_run_time_seconds": 8943.71098613739,
+      "total_repo_updates": 150612,
       "previous_total_buckets": 226,
       "previous_total_recipes": 3327,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
-      "total_evictions": 97,
+      "total_evictions": 98,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.7057678699493408,
-      "last_run_update_time": 1.7058651447296143,
+      "last_run_discover_time": 0.2989621162414551,
+      "last_run_update_time": 2.3262252807617188,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.8540973663330078,
       "total_unique_recipes": 2930,
       "auto_update_percentage": 36.01,
       "official_recipes": 481,
       "community_recipes": 2846,
-      "stale_buckets": 127,
+      "stale_buckets": 129,
       "shovel_buckets": 0,
       "scoop_buckets": 226
     }
