@@ -12,5 +12,5 @@
 * [ms-ripgrep.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/ms-ripgrep.json)
 * [thunderbird-polish.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/thunderbird-polish.json)
 * [awless.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/awless.json)
-* [dig.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/dig.json)
 * [jira-cli.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/jira-cli.json)
+* [dig.json](https://github.com/alkuzad/scoop-bucket/blob/master/bucket/dig.json)
