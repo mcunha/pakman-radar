@@ -9,6 +9,6 @@
 
 ## 📦 Recipes (4)
 * [goreleaser.json](https://github.com/goreleaser/scoop-bucket/blob/master/bucket/goreleaser.json)
-* [nfpm.json](https://github.com/goreleaser/scoop-bucket/blob/master/bucket/nfpm.json)
 * [goreleaser-pro.json](https://github.com/goreleaser/scoop-bucket/blob/master/bucket/goreleaser-pro.json)
 * [chglog.json](https://github.com/goreleaser/scoop-bucket/blob/master/bucket/chglog.json)
+* [nfpm.json](https://github.com/goreleaser/scoop-bucket/blob/master/bucket/nfpm.json)

@@ -179,32 +179,44 @@
     {
       "full_name": "touhoured/ScoopBucket-404",
       "evicted_at": "2026-12-06T23:26:20Z"
+    },
+    {
+      "full_name": "ItsGlassPlus1/scoop-bucket",
+      "evicted_at": "2026-12-07T22:59:47Z"
+    },
+    {
+      "full_name": "hannes-wan/scoop-hannes-software",
+      "evicted_at": "2026-12-07T22:59:51Z"
+    },
+    {
+      "full_name": "latch-remote/scoop-bucket",
+      "evicted_at": "2026-12-07T22:59:59Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-07T08:28:16Z",
-    "count": 45,
+    "generated_at": "2026-12-07T23:00:05Z",
+    "count": 48,
     "global_metrics": {
-      "total_runs": 2516,
-      "total_run_time_seconds": 357744.50720858574,
-      "total_repo_updates": 171423,
-      "previous_total_buckets": 2045,
-      "previous_total_recipes": 145197,
-      "bucket_velocity": 0,
-      "recipe_velocity": 0,
-      "total_evictions": 98,
+      "total_runs": 2517,
+      "total_run_time_seconds": 357769.72327518463,
+      "total_repo_updates": 171538,
+      "previous_total_buckets": 2042,
+      "previous_total_recipes": 145176,
+      "bucket_velocity": -3,
+      "recipe_velocity": -21,
+      "total_evictions": 101,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.11214280128479,
-      "last_run_update_time": 71.64723753929138,
-      "ecosystem_reliability": 89.1,
-      "cache_size_mb": 11.245157241821289,
-      "total_unique_recipes": 33532,
+      "last_run_discover_time": 4.022932052612305,
+      "last_run_update_time": 20.215529441833496,
+      "ecosystem_reliability": 89.2,
+      "cache_size_mb": 11.24412727355957,
+      "total_unique_recipes": 33513,
       "auto_update_percentage": 85.55,
-      "official_recipes": 65251,
-      "community_recipes": 79946,
+      "official_recipes": 65250,
+      "community_recipes": 79926,
       "stale_buckets": 519,
       "shovel_buckets": 25,
-      "scoop_buckets": 2020
+      "scoop_buckets": 2017
     }
   }
 }
