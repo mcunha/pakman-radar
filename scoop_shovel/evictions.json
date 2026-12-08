@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "EmbrasureAI/scoop-bucket",
-      "evicted_at": "2026-09-09T04:50:12Z"
-    },
-    {
       "full_name": "julian-corbet/scoop-dotkeeper",
       "evicted_at": "2026-09-10T14:31:02Z"
     },
@@ -194,29 +190,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-07T23:00:05Z",
-    "count": 48,
+    "generated_at": "2026-12-08T08:18:52Z",
+    "count": 47,
     "global_metrics": {
-      "total_runs": 2517,
-      "total_run_time_seconds": 357769.72327518463,
-      "total_repo_updates": 171538,
-      "previous_total_buckets": 2042,
-      "previous_total_recipes": 145176,
-      "bucket_velocity": -3,
-      "recipe_velocity": -21,
+      "total_runs": 2518,
+      "total_run_time_seconds": 357865.0162112713,
+      "total_repo_updates": 171624,
+      "previous_total_buckets": 2045,
+      "previous_total_recipes": 145183,
+      "bucket_velocity": 3,
+      "recipe_velocity": 7,
       "total_evictions": 101,
       "total_api_retries": 2,
-      "last_run_discover_time": 4.022932052612305,
-      "last_run_update_time": 20.215529441833496,
+      "last_run_discover_time": 3.8353028297424316,
+      "last_run_update_time": 90.62104368209839,
       "ecosystem_reliability": 89.2,
-      "cache_size_mb": 11.24412727355957,
-      "total_unique_recipes": 33513,
+      "cache_size_mb": 11.244197845458984,
+      "total_unique_recipes": 33520,
       "auto_update_percentage": 85.55,
       "official_recipes": 65250,
-      "community_recipes": 79926,
+      "community_recipes": 79933,
       "stale_buckets": 519,
       "shovel_buckets": 25,
-      "scoop_buckets": 2017
+      "scoop_buckets": 2020
     }
   }
 }

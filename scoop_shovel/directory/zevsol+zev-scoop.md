@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [qoder-cli.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/qoder-cli.json)
-* [antigravity-ide.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/antigravity-ide.json)
-* [qoder-cn-cli.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/qoder-cn-cli.json)
 * [antigravity-cli.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/antigravity-cli.json)
+* [qoder-cn-cli.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/qoder-cn-cli.json)
+* [antigravity-ide.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/antigravity-ide.json)
+* [qoder-cli.json](https://github.com/zevsol/zev-scoop/blob/main/bucket/qoder-cli.json)
