@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [lsnet.json](https://github.com/sanford/scoop-bucket/blob/master/bucket/lsnet.json)
 * [lsmd.json](https://github.com/sanford/scoop-bucket/blob/master/bucket/lsmd.json)
+* [lsnet.json](https://github.com/sanford/scoop-bucket/blob/master/bucket/lsnet.json)
 * [lshn.json](https://github.com/sanford/scoop-bucket/blob/master/bucket/lshn.json)

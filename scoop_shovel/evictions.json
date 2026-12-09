@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "julian-corbet/scoop-dotkeeper",
-      "evicted_at": "2026-09-10T14:31:02Z"
-    },
-    {
       "full_name": "Lelio88/he-bucket",
       "evicted_at": "2026-09-11T04:47:31Z"
     },
@@ -190,29 +186,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-09T05:54:09Z",
-    "count": 47,
+    "generated_at": "2026-12-09T21:14:53Z",
+    "count": 46,
     "global_metrics": {
-      "total_runs": 2520,
-      "total_run_time_seconds": 357912.74222016335,
-      "total_repo_updates": 171819,
-      "previous_total_buckets": 2057,
-      "previous_total_recipes": 145488,
-      "bucket_velocity": 9,
-      "recipe_velocity": 9,
+      "total_runs": 2521,
+      "total_run_time_seconds": 357940.88439130783,
+      "total_repo_updates": 171928,
+      "previous_total_buckets": 2061,
+      "previous_total_recipes": 145500,
+      "bucket_velocity": 4,
+      "recipe_velocity": 12,
       "total_evictions": 101,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.0074622631073,
-      "last_run_update_time": 15.492631912231445,
-      "ecosystem_reliability": 89.2,
-      "cache_size_mb": 11.276583671569824,
-      "total_unique_recipes": 33706,
+      "last_run_discover_time": 3.139507532119751,
+      "last_run_update_time": 24.119407415390015,
+      "ecosystem_reliability": 89.4,
+      "cache_size_mb": 11.278606414794922,
+      "total_unique_recipes": 33709,
       "auto_update_percentage": 85.52,
       "official_recipes": 65329,
-      "community_recipes": 80159,
+      "community_recipes": 80171,
       "stale_buckets": 520,
       "shovel_buckets": 25,
-      "scoop_buckets": 2032
+      "scoop_buckets": 2036
     }
   }
 }
