@@ -9,6 +9,6 @@
 
 ## 📦 Recipes (4)
 * [askiso.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/askiso.json)
-* [noya-cli.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/noya-cli.json)
-* [stratos.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/stratos.json)
 * [dot.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/dot.json)
+* [stratos.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/stratos.json)
+* [noya-cli.json](https://github.com/sebastienrousseau/scoop-bucket/blob/main/bucket/noya-cli.json)
