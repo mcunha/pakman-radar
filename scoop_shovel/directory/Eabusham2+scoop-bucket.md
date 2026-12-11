@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
+* [priomode.json](https://github.com/Eabusham2/scoop-bucket/blob/main/bucket/priomode.json)
 * [maxpriogames.json](https://github.com/Eabusham2/scoop-bucket/blob/main/bucket/maxpriogames.json)
 * [drivetempmon.json](https://github.com/Eabusham2/scoop-bucket/blob/main/bucket/drivetempmon.json)
-* [priomode.json](https://github.com/Eabusham2/scoop-bucket/blob/main/bucket/priomode.json)
