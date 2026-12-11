@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "uzielvgx/scoop-bucket",
-      "evicted_at": "2026-09-11T09:48:46Z"
-    },
-    {
       "full_name": "Cooperter/scoop-bucket",
       "evicted_at": "2026-09-23T17:10:36Z"
     },
@@ -190,29 +186,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-10T09:46:20Z",
-    "count": 47,
+    "generated_at": "2026-12-11T03:36:19Z",
+    "count": 46,
     "global_metrics": {
-      "total_runs": 2522,
-      "total_run_time_seconds": 357966.99285292625,
-      "total_repo_updates": 172042,
-      "previous_total_buckets": 2070,
-      "previous_total_recipes": 145515,
-      "bucket_velocity": 9,
-      "recipe_velocity": 15,
+      "total_runs": 2523,
+      "total_run_time_seconds": 357991.4226400852,
+      "total_repo_updates": 172182,
+      "previous_total_buckets": 2082,
+      "previous_total_recipes": 145532,
+      "bucket_velocity": 12,
+      "recipe_velocity": 17,
       "total_evictions": 103,
       "total_api_retries": 2,
-      "last_run_discover_time": 4.558809995651245,
-      "last_run_update_time": 20.597893238067627,
-      "ecosystem_reliability": 89.4,
-      "cache_size_mb": 11.283302307128906,
-      "total_unique_recipes": 33724,
+      "last_run_discover_time": 4.3023481369018555,
+      "last_run_update_time": 19.31294584274292,
+      "ecosystem_reliability": 89.5,
+      "cache_size_mb": 11.290535926818848,
+      "total_unique_recipes": 33739,
       "auto_update_percentage": 85.52,
       "official_recipes": 65329,
-      "community_recipes": 80186,
+      "community_recipes": 80203,
       "stale_buckets": 519,
       "shovel_buckets": 25,
-      "scoop_buckets": 2045
+      "scoop_buckets": 2057
     }
   }
 }
