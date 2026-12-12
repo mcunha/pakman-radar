@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [frostline.json](https://github.com/Yvsleyen00941/scoop-bucket/blob/master/bucket/frostline.json)
 * [hup.json](https://github.com/Yvsleyen00941/scoop-bucket/blob/master/bucket/hup.json)
+* [frostline.json](https://github.com/Yvsleyen00941/scoop-bucket/blob/master/bucket/frostline.json)
