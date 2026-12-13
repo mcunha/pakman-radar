@@ -183,30 +183,34 @@
     {
       "full_name": "vvhatislove/scoop-bucket",
       "evicted_at": "2026-12-10T09:46:08Z"
+    },
+    {
+      "full_name": "genehjr/https-github.com-alphiniti-scoop-bucket",
+      "evicted_at": "2026-12-13T03:00:50Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-12T11:13:27Z",
-    "count": 46,
+    "generated_at": "2026-12-13T03:00:54Z",
+    "count": 47,
     "global_metrics": {
-      "total_runs": 2525,
-      "total_run_time_seconds": 358055.4908466339,
-      "total_repo_updates": 172429,
+      "total_runs": 2526,
+      "total_run_time_seconds": 358074.3412361145,
+      "total_repo_updates": 172570,
       "previous_total_buckets": 2102,
       "previous_total_recipes": 145559,
-      "bucket_velocity": 10,
-      "recipe_velocity": 17,
-      "total_evictions": 103,
+      "bucket_velocity": 0,
+      "recipe_velocity": 0,
+      "total_evictions": 104,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.378723621368408,
-      "last_run_update_time": 11.99165391921997,
+      "last_run_discover_time": 0.21986675262451172,
+      "last_run_update_time": 17.932331323623657,
       "ecosystem_reliability": 89.7,
-      "cache_size_mb": 11.302896499633789,
+      "cache_size_mb": 11.304454803466797,
       "total_unique_recipes": 33766,
       "auto_update_percentage": 85.52,
       "official_recipes": 65329,
       "community_recipes": 80230,
-      "stale_buckets": 519,
+      "stale_buckets": 520,
       "shovel_buckets": 25,
       "scoop_buckets": 2077
     }
