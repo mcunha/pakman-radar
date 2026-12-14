@@ -73,8 +73,8 @@ A combined list of every source discovered in the ecosystem.
 </details>
 
 # 🛠️ Operational Health (Crawler Metrics)
-* **Total Crawler Runs**: 2527
-* **Total Repo Updates**: 84128
+* **Total Crawler Runs**: 2528
+* **Total Repo Updates**: 84160
 * **Ecosystem Growth (Since Last Run)**:
   * 🪣 +0 Repositories
   * 📦 +0 Recipes
@@ -82,6 +82,6 @@ A combined list of every source discovered in the ecosystem.
 * **API Rate Limit Retries**: ⏳ 2
 * **Cache Size**: 💾 0.91 MB
 * **Pipeline Times (Last Run)**:
-  * 🔍 Discovery: 0.25s
-  * 📥 Update: 11.81s
-* **Cumulative Compute Time**: 736.8 minutes
+  * 🔍 Discovery: 1.43s
+  * 📥 Update: 10.50s
+* **Cumulative Compute Time**: 737.0 minutes
