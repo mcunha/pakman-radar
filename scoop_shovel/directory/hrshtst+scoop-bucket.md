@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
-* [inkscape-extension-textext.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/inkscape-extension-textext.json)
-* [gtksourceview-for-inkscape-windows.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/gtksourceview-for-inkscape-windows.json)
-* [sjisunzip.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/sjisunzip.json)
-* [pstoedit.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/pstoedit.json)
 * [cubeice.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/cubeice.json)
+* [inkscape-extension-textext.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/inkscape-extension-textext.json)
+* [pstoedit.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/pstoedit.json)
+* [sjisunzip.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/sjisunzip.json)
+* [gtksourceview-for-inkscape-windows.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/gtksourceview-for-inkscape-windows.json)
 * [keyhac.json](https://github.com/hrshtst/scoop-bucket/blob/master/bucket/keyhac.json)
