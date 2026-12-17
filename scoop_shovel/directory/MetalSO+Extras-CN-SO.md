@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [helium-ctf.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/helium-ctf.json)
-* [aigcpanel.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/aigcpanel.json)
+* [artex.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/artex.json)
 * [af-media-bar.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/af-media-bar.json)
 * [workbuddy2api-panel.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/workbuddy2api-panel.json)
-* [artex.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/artex.json)
+* [helium-ctf.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/helium-ctf.json)
+* [aigcpanel.json](https://github.com/MetalSO/Extras-CN-SO/blob/master/bucket/aigcpanel.json)
