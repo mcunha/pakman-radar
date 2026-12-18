@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [clipjump.json](https://github.com/Nirose/node/blob/main/bucket/clipjump.json)
+* [unchromium.json](https://github.com/Nirose/node/blob/main/bucket/unchromium.json)
 * [stremio.json](https://github.com/Nirose/node/blob/main/bucket/stremio.json)
 * [pydebloatx.json](https://github.com/Nirose/node/blob/main/bucket/pydebloatx.json)
-* [unchromium.json](https://github.com/Nirose/node/blob/main/bucket/unchromium.json)
+* [clipjump.json](https://github.com/Nirose/node/blob/main/bucket/clipjump.json)
 * [popcorn-time.json](https://github.com/Nirose/node/blob/main/bucket/popcorn-time.json)

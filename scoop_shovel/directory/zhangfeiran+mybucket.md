@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [eudic.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/eudic.json)
-* [idm.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/idm.json)
 * [sshfs-win.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/sshfs-win.json)
-* [winfsp.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/winfsp.json)
-* [freefilesync-np.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/freefilesync-np.json)
-* [bandizip6.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/bandizip6.json)
-* [miniconda3.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/miniconda3.json)
 * [everything-alpha.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/everything-alpha.json)
+* [idm.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/idm.json)
+* [bandizip6.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/bandizip6.json)
+* [freefilesync-np.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/freefilesync-np.json)
+* [miniconda3.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/miniconda3.json)
+* [eudic.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/eudic.json)
+* [winfsp.json](https://github.com/zhangfeiran/mybucket/blob/master/bucket/winfsp.json)
