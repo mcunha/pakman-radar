@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [sayglyph.json](https://github.com/DamienDrash/scoop-bucket/blob/main/bucket/sayglyph.json)
 * [404me.json](https://github.com/DamienDrash/scoop-bucket/blob/main/bucket/404me.json)
+* [sayglyph.json](https://github.com/DamienDrash/scoop-bucket/blob/main/bucket/sayglyph.json)

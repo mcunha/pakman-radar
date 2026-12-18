@@ -8,13 +8,13 @@
 
 
 ## 📦 Recipes (10)
-* [boost.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/boost.json)
+* [extra-cmake-modules.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/extra-cmake-modules.json)
 * [emule-community-zh-cn-lang.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/emule-community-zh-cn-lang.json)
-* [liblz4.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/liblz4.json)
-* [less.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/less.json)
 * [libgit2.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/libgit2.json)
 * [flac.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/flac.json)
-* [libpsl.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/libpsl.json)
-* [extra-cmake-modules.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/extra-cmake-modules.json)
 * [libuv.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/libuv.json)
+* [boost.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/boost.json)
+* [libpsl.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/libpsl.json)
+* [less.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/less.json)
+* [liblz4.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/liblz4.json)
 * [pdcurses.json](https://github.com/amorphobia/ScoopSources/blob/master/bucket/pdcurses.json)
