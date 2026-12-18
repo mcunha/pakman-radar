@@ -191,32 +191,36 @@
     {
       "full_name": "bodrick/scoop-bucket",
       "evicted_at": "2026-12-18T06:43:00Z"
+    },
+    {
+      "full_name": "marknefedov/scoop-bucket",
+      "evicted_at": "2026-12-18T14:00:00Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-18T06:43:19Z",
-    "count": 48,
+    "generated_at": "2026-12-18T14:00:14Z",
+    "count": 49,
     "global_metrics": {
-      "total_runs": 2538,
-      "total_run_time_seconds": 358824.09860634804,
-      "total_repo_updates": 173752,
-      "previous_total_buckets": 2121,
-      "previous_total_recipes": 146124,
-      "bucket_velocity": 2,
-      "recipe_velocity": -3,
-      "total_evictions": 105,
+      "total_runs": 2539,
+      "total_run_time_seconds": 358838.6171708107,
+      "total_repo_updates": 173843,
+      "previous_total_buckets": 2120,
+      "previous_total_recipes": 146123,
+      "bucket_velocity": -1,
+      "recipe_velocity": -1,
+      "total_evictions": 106,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.1618645191192627,
-      "last_run_update_time": 21.670528888702393,
-      "ecosystem_reliability": 88.9,
-      "cache_size_mb": 11.351325035095215,
-      "total_unique_recipes": 33993,
+      "last_run_discover_time": 0.26778173446655273,
+      "last_run_update_time": 13.403039932250977,
+      "ecosystem_reliability": 88.8,
+      "cache_size_mb": 11.352563858032227,
+      "total_unique_recipes": 33992,
       "auto_update_percentage": 85.43,
       "official_recipes": 65434,
-      "community_recipes": 80690,
-      "stale_buckets": 519,
+      "community_recipes": 80689,
+      "stale_buckets": 520,
       "shovel_buckets": 25,
-      "scoop_buckets": 2096
+      "scoop_buckets": 2095
     }
   }
 }
