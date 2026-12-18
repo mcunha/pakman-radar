@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [noto-sans-thai-looped.json](https://github.com/porrrq/scoop-bucket/blob/main/bucket/noto-sans-thai-looped.json)
 * [sipa-thai-national-fonts.json](https://github.com/porrrq/scoop-bucket/blob/main/bucket/sipa-thai-national-fonts.json)
+* [noto-sans-thai-looped.json](https://github.com/porrrq/scoop-bucket/blob/main/bucket/noto-sans-thai-looped.json)
 * [tlwg.json](https://github.com/porrrq/scoop-bucket/blob/main/bucket/tlwg.json)

@@ -187,32 +187,36 @@
     {
       "full_name": "genehjr/https-github.com-alphiniti-scoop-bucket",
       "evicted_at": "2026-12-13T03:00:50Z"
+    },
+    {
+      "full_name": "bodrick/scoop-bucket",
+      "evicted_at": "2026-12-18T06:43:00Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-18T00:43:20Z",
-    "count": 47,
+    "generated_at": "2026-12-18T06:43:19Z",
+    "count": 48,
     "global_metrics": {
-      "total_runs": 2537,
-      "total_run_time_seconds": 358798.3591592312,
-      "total_repo_updates": 173672,
-      "previous_total_buckets": 2119,
-      "previous_total_recipes": 146127,
-      "bucket_velocity": 1,
-      "recipe_velocity": 2,
-      "total_evictions": 104,
+      "total_runs": 2538,
+      "total_run_time_seconds": 358824.09860634804,
+      "total_repo_updates": 173752,
+      "previous_total_buckets": 2121,
+      "previous_total_recipes": 146124,
+      "bucket_velocity": 2,
+      "recipe_velocity": -3,
+      "total_evictions": 105,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.660658121109009,
-      "last_run_update_time": 13.590265989303589,
+      "last_run_discover_time": 3.1618645191192627,
+      "last_run_update_time": 21.670528888702393,
       "ecosystem_reliability": 88.9,
-      "cache_size_mb": 11.352336883544922,
-      "total_unique_recipes": 33988,
-      "auto_update_percentage": 85.44,
-      "official_recipes": 65432,
-      "community_recipes": 80695,
+      "cache_size_mb": 11.351325035095215,
+      "total_unique_recipes": 33993,
+      "auto_update_percentage": 85.43,
+      "official_recipes": 65434,
+      "community_recipes": 80690,
       "stale_buckets": 519,
       "shovel_buckets": 25,
-      "scoop_buckets": 2094
+      "scoop_buckets": 2096
     }
   }
 }
