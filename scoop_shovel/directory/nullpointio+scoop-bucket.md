@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
+* [turnoffmonitor.json](https://github.com/nullpointio/scoop-bucket/blob/main/bucket/turnoffmonitor.json)
 * [pastebox.json](https://github.com/nullpointio/scoop-bucket/blob/main/bucket/pastebox.json)
 * [kilobyt.json](https://github.com/nullpointio/scoop-bucket/blob/main/bucket/kilobyt.json)
-* [turnoffmonitor.json](https://github.com/nullpointio/scoop-bucket/blob/main/bucket/turnoffmonitor.json)

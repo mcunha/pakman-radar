@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [hyper-v-switch.json](https://github.com/RaynerSec/scoop-bucket/blob/master/bucket/hyper-v-switch.json)
 * [hyper-v-switch-np.json](https://github.com/RaynerSec/scoop-bucket/blob/master/bucket/hyper-v-switch-np.json)
+* [hyper-v-switch.json](https://github.com/RaynerSec/scoop-bucket/blob/master/bucket/hyper-v-switch.json)

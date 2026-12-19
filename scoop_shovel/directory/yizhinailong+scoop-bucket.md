@@ -9,7 +9,7 @@
 
 ## 📦 Recipes (5)
 * [sccache.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/sccache.json)
-* [go.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/go.json)
 * [mcpp.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/mcpp.json)
 * [xmake.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/xmake.json)
+* [go.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/go.json)
 * [ccache.json](https://github.com/yizhinailong/scoop-bucket/blob/master/bucket/ccache.json)
