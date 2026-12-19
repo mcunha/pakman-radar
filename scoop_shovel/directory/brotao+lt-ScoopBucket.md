@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [disktree.json](https://github.com/brotao/lt-ScoopBucket/blob/main/bucket/disktree.json)
 * [desktop-cc-gui.json](https://github.com/brotao/lt-ScoopBucket/blob/main/bucket/desktop-cc-gui.json)
+* [disktree.json](https://github.com/brotao/lt-ScoopBucket/blob/main/bucket/disktree.json)
