@@ -8,13 +8,13 @@
 
 
 ## 📦 Recipes (10)
-* [open-in.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/open-in.json)
-* [filejuggler.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/filejuggler.json)
-* [movemouse.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/movemouse.json)
+* [broguece.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/broguece.json)
+* [sound-manager.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/sound-manager.json)
 * [block-goose-cli.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/block-goose-cli.json)
 * [block-goose.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/block-goose.json)
+* [filejuggler.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/filejuggler.json)
 * [jump-desktop-connect.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/jump-desktop-connect.json)
-* [sound-manager.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/sound-manager.json)
+* [open-in.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/open-in.json)
 * [gk-cli.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/gk-cli.json)
+* [movemouse.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/movemouse.json)
 * [jump-desktop.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/jump-desktop.json)
-* [broguece.json](https://github.com/warthurton/scoop-misc/blob/master/bucket/broguece.json)
