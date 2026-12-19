@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [tokenmgr.json](https://github.com/davidcrumpton/scoop-bucket/blob/main/bucket/tokenmgr.json)
 * [mcwsd.json](https://github.com/davidcrumpton/scoop-bucket/blob/main/bucket/mcwsd.json)
+* [tokenmgr.json](https://github.com/davidcrumpton/scoop-bucket/blob/main/bucket/tokenmgr.json)

@@ -9,7 +9,7 @@
       "default_branch": "main",
       "topics": [],
       "last_checked": "2026-05-14T14:08:24Z",
-      "pushed_at": "2026-12-13T09:02:56Z",
+      "pushed_at": "2026-12-19T17:58:06Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -90,7 +90,7 @@
         "winget-repo"
       ],
       "last_checked": "2026-06-26T22:49:02Z",
-      "pushed_at": "2026-12-14T01:44:00Z",
+      "pushed_at": "2026-12-19T18:24:41Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -183,22 +183,22 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-19T14:17:46Z",
+    "generated_at": "2026-12-19T18:32:02Z",
     "count": 2,
     "global_metrics": {
-      "total_runs": 2544,
-      "total_run_time_seconds": 44463.59783291817,
-      "total_repo_updates": 84674,
+      "total_runs": 2545,
+      "total_run_time_seconds": 44483.583940029144,
+      "total_repo_updates": 84706,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
       "total_evictions": 111,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.19620966911315918,
-      "last_run_update_time": 16.26484775543213,
+      "last_run_discover_time": 3.260836601257324,
+      "last_run_update_time": 16.705217123031616,
       "ecosystem_reliability": 100.0,
-      "cache_size_mb": 0.9176397323608398,
+      "cache_size_mb": 0.9186525344848633,
       "total_unique_recipes": 1873,
       "auto_update_percentage": 0.0,
       "official_recipes": 4970,
