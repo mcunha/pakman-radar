@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [recite.json](https://github.com/blancodagoat/scoop-bucket/blob/master/bucket/recite.json)
 * [dejavu.json](https://github.com/blancodagoat/scoop-bucket/blob/master/bucket/dejavu.json)
 * [triumvirate.json](https://github.com/blancodagoat/scoop-bucket/blob/master/bucket/triumvirate.json)
 * [memento.json](https://github.com/blancodagoat/scoop-bucket/blob/master/bucket/memento.json)
+* [recite.json](https://github.com/blancodagoat/scoop-bucket/blob/master/bucket/recite.json)
