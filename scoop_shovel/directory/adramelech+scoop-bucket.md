@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [myxterm.json](https://github.com/adramelech/scoop-bucket/blob/main/bucket/myxterm.json)
 * [myxterm-rc.json](https://github.com/adramelech/scoop-bucket/blob/main/bucket/myxterm-rc.json)
+* [myxterm.json](https://github.com/adramelech/scoop-bucket/blob/main/bucket/myxterm.json)

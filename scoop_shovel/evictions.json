@@ -199,32 +199,36 @@
     {
       "full_name": "Josue2727/scoop-axolot",
       "evicted_at": "2026-12-18T22:52:51Z"
+    },
+    {
+      "full_name": "Gravelclirevere/ShovelKnight-Cheats",
+      "evicted_at": "2026-12-20T13:29:40Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-20T06:31:21Z",
-    "count": 50,
+    "generated_at": "2026-12-20T13:29:46Z",
+    "count": 51,
     "global_metrics": {
-      "total_runs": 2548,
-      "total_run_time_seconds": 359290.4849483967,
-      "total_repo_updates": 174561,
-      "previous_total_buckets": 2141,
-      "previous_total_recipes": 146216,
-      "bucket_velocity": 4,
-      "recipe_velocity": 56,
-      "total_evictions": 107,
+      "total_runs": 2549,
+      "total_run_time_seconds": 359304.7816212177,
+      "total_repo_updates": 174656,
+      "previous_total_buckets": 2158,
+      "previous_total_recipes": 146257,
+      "bucket_velocity": 17,
+      "recipe_velocity": 41,
+      "total_evictions": 108,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.116485595703125,
-      "last_run_update_time": 15.299819946289062,
-      "ecosystem_reliability": 88.8,
-      "cache_size_mb": 11.369750022888184,
-      "total_unique_recipes": 34076,
-      "auto_update_percentage": 85.41,
+      "last_run_discover_time": 2.7902567386627197,
+      "last_run_update_time": 10.893503904342651,
+      "ecosystem_reliability": 88.9,
+      "cache_size_mb": 11.380558967590332,
+      "total_unique_recipes": 34117,
+      "auto_update_percentage": 85.4,
       "official_recipes": 65435,
-      "community_recipes": 80781,
+      "community_recipes": 80822,
       "stale_buckets": 519,
       "shovel_buckets": 25,
-      "scoop_buckets": 2116
+      "scoop_buckets": 2133
     }
   }
 }

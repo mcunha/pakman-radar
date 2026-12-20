@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [utavo.json](https://github.com/Voidwalker-AT/scoop-bucket/blob/main/bucket/utavo.json)
 * [ulvo.json](https://github.com/Voidwalker-AT/scoop-bucket/blob/main/bucket/ulvo.json)
+* [utavo.json](https://github.com/Voidwalker-AT/scoop-bucket/blob/main/bucket/utavo.json)
