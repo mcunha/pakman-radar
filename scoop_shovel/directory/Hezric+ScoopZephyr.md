@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [codex-acp.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/codex-acp.json)
-* [autohotkey.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/autohotkey.json)
-* [cua-driver.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/cua-driver.json)
 * [homing.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/homing.json)
+* [codex-acp.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/codex-acp.json)
+* [cua-driver.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/cua-driver.json)
 * [hex.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/hex.json)
 * [agent-speed.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/agent-speed.json)
 * [earmuff.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/earmuff.json)
 * [lineup.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/lineup.json)
+* [autohotkey.json](https://github.com/Hezric/ScoopZephyr/blob/main/bucket/autohotkey.json)

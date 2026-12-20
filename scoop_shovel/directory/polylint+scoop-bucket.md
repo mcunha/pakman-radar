@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [adrlint.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/adrlint.json)
-* [uncomment.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/uncomment.json)
 * [polylint.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/polylint.json)
-* [skif.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/skif.json)
 * [poly.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/poly.json)
+* [uncomment.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/uncomment.json)
+* [skif.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/skif.json)
+* [adrlint.json](https://github.com/polylint/scoop-bucket/blob/main/bucket/adrlint.json)
