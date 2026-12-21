@@ -8,13 +8,13 @@
 
 
 ## 📦 Recipes (10)
-* [vceencc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/vceencc.json)
-* [psisiarc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/psisiarc.json)
 * [b24tovtt.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/b24tovtt.json)
-* [tcpmon.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tcpmon.json)
-* [tsmemseg.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tsmemseg.json)
+* [bzeditor.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/bzeditor.json)
+* [psisiarc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/psisiarc.json)
 * [tsduck.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tsduck.json)
+* [tsmemseg.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tsmemseg.json)
+* [vceencc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/vceencc.json)
 * [nvencc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/nvencc.json)
 * [qsvencc.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/qsvencc.json)
+* [tcpmon.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tcpmon.json)
 * [tsreadex.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/tsreadex.json)
-* [bzeditor.json](https://github.com/ycrack/scoop-ycrack/blob/master/bucket/bzeditor.json)

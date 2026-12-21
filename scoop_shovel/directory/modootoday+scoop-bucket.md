@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [specfold.json](https://github.com/modootoday/scoop-bucket/blob/main/bucket/specfold.json)
-* [arks1.json](https://github.com/modootoday/scoop-bucket/blob/main/bucket/arks1.json)
 * [arks.json](https://github.com/modootoday/scoop-bucket/blob/main/bucket/arks.json)
+* [arks1.json](https://github.com/modootoday/scoop-bucket/blob/main/bucket/arks1.json)
+* [specfold.json](https://github.com/modootoday/scoop-bucket/blob/main/bucket/specfold.json)

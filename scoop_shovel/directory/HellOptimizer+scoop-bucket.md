@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [edge-manager.json](https://github.com/HellOptimizer/scoop-bucket/blob/main/bucket/edge-manager.json)
-* [services-manager.json](https://github.com/HellOptimizer/scoop-bucket/blob/main/bucket/services-manager.json)
 * [regtweaker.json](https://github.com/HellOptimizer/scoop-bucket/blob/main/bucket/regtweaker.json)
+* [services-manager.json](https://github.com/HellOptimizer/scoop-bucket/blob/main/bucket/services-manager.json)
+* [edge-manager.json](https://github.com/HellOptimizer/scoop-bucket/blob/main/bucket/edge-manager.json)
