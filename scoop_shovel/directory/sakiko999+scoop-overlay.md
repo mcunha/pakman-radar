@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [magpie-ai.json](https://github.com/sakiko999/scoop-overlay/blob/main/bucket/magpie-ai.json)
 * [steamcommunity-302.json](https://github.com/sakiko999/scoop-overlay/blob/main/bucket/steamcommunity-302.json)
+* [magpie-ai.json](https://github.com/sakiko999/scoop-overlay/blob/main/bucket/magpie-ai.json)

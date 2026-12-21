@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [ompanion.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/ompanion.json)
 * [flectar-mail.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/flectar-mail.json)
-* [kyllene.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/kyllene.json)
 * [agora-desktop.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/agora-desktop.json)
+* [ompanion.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/ompanion.json)
+* [kyllene.json](https://github.com/goetterbote2342/scoop-bucket/blob/master/bucket/kyllene.json)
