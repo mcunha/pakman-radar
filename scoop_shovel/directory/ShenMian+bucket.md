@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [tracker.json](https://github.com/ShenMian/bucket/blob/master/bucket/tracker.json)
-* [blender.json](https://github.com/ShenMian/bucket/blob/master/bucket/blender.json)
-* [sokoban-cpp.json](https://github.com/ShenMian/bucket/blob/master/bucket/sokoban-cpp.json)
 * [sokoban.json](https://github.com/ShenMian/bucket/blob/master/bucket/sokoban.json)
+* [tracker.json](https://github.com/ShenMian/bucket/blob/master/bucket/tracker.json)
+* [sokoban-cpp.json](https://github.com/ShenMian/bucket/blob/master/bucket/sokoban-cpp.json)
+* [blender.json](https://github.com/ShenMian/bucket/blob/master/bucket/blender.json)
 * [gomoku.json](https://github.com/ShenMian/bucket/blob/master/bucket/gomoku.json)

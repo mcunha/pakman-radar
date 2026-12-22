@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [forgit.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/forgit.json)
+* [mgitstatus.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/mgitstatus.json)
+* [ugit.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/ugit.json)
 * [warp-wd.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/warp-wd.json)
 * [refrenv.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/refrenv.json)
-* [git-sync.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/git-sync.json)
-* [ugit.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/ugit.json)
-* [mgitstatus.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/mgitstatus.json)
 * [has.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/has.json)
+* [git-sync.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/git-sync.json)
 * [git-extras.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/git-extras.json)
+* [forgit.json](https://github.com/scillidan/scoop-bash/blob/master/bucket/forgit.json)

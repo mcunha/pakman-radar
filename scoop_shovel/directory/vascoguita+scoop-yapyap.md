@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [yapyap-beta.json](https://github.com/vascoguita/scoop-yapyap/blob/master/bucket/yapyap-beta.json)
 * [yapyap.json](https://github.com/vascoguita/scoop-yapyap/blob/master/bucket/yapyap.json)
+* [yapyap-beta.json](https://github.com/vascoguita/scoop-yapyap/blob/master/bucket/yapyap-beta.json)
