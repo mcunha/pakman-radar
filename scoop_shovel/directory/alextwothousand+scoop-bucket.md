@@ -10,5 +10,5 @@
 ## 📦 Recipes (4)
 * [openssl-developer.json](https://github.com/alextwothousand/scoop-bucket/blob/main/bucket/openssl-developer.json)
 * [sampctl.json](https://github.com/alextwothousand/scoop-bucket/blob/main/bucket/sampctl.json)
-* [cheat-engine.json](https://github.com/alextwothousand/scoop-bucket/blob/main/bucket/cheat-engine.json)
 * [winfetch.json](https://github.com/alextwothousand/scoop-bucket/blob/main/bucket/winfetch.json)
+* [cheat-engine.json](https://github.com/alextwothousand/scoop-bucket/blob/main/bucket/cheat-engine.json)

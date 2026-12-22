@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [qttabbar.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/qttabbar.json)
+* [wingetui.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/wingetui.json)
 * [sqlite-2022.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/sqlite-2022.json)
+* [potplayer.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/potplayer.json)
 * [cpu-z-cn.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/cpu-z-cn.json)
+* [qttabbar.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/qttabbar.json)
 * [misans.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/misans.json)
 * [IntelliJ-IDEA-Ultimate-portable.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/IntelliJ-IDEA-Ultimate-portable.json)
-* [potplayer.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/potplayer.json)
-* [wingetui.json](https://github.com/gaojr/MyScoopBucket/blob/master/bucket/wingetui.json)

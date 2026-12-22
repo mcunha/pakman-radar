@@ -9,6 +9,6 @@
 
 ## 📦 Recipes (4)
 * [onefetch.json](https://github.com/ankddev/scoop-ankddev/blob/main/bucket/onefetch.json)
-* [msedit.json](https://github.com/ankddev/scoop-ankddev/blob/main/bucket/msedit.json)
 * [gengo.json](https://github.com/ankddev/scoop-ankddev/blob/main/bucket/gengo.json)
 * [envfetch.json](https://github.com/ankddev/scoop-ankddev/blob/main/bucket/envfetch.json)
+* [msedit.json](https://github.com/ankddev/scoop-ankddev/blob/main/bucket/msedit.json)

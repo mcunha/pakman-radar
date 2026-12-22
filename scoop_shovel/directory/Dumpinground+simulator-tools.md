@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [nsz.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/nsz.json)
-* [gyro.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/gyro.json)
-* [switch-firmware.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/switch-firmware.json)
 * [ps2-bios.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/ps2-bios.json)
 * [cdecrypt.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/cdecrypt.json)
+* [switch-firmware.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/switch-firmware.json)
+* [nsz.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/nsz.json)
+* [gyro.json](https://github.com/Dumpinground/simulator-tools/blob/master/bucket/gyro.json)

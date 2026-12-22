@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "Cooperter/scoop-bucket",
-      "evicted_at": "2026-09-23T17:10:36Z"
-    },
-    {
       "full_name": "pingu6/Athena",
       "evicted_at": "2026-09-23T23:46:11Z"
     },
@@ -207,23 +203,31 @@
     {
       "full_name": "Gravelclirevere/ShovelKnight-Cheats",
       "evicted_at": "2026-12-20T13:29:40Z"
+    },
+    {
+      "full_name": "Humorist7336/bucket",
+      "evicted_at": "2026-12-22T22:07:09Z"
+    },
+    {
+      "full_name": "svkoh/scoop-bucket",
+      "evicted_at": "2026-12-22T22:07:14Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-22T16:56:05Z",
-    "count": 52,
+    "generated_at": "2026-12-22T22:09:16Z",
+    "count": 53,
     "global_metrics": {
-      "total_runs": 2557,
-      "total_run_time_seconds": 9139.306498289108,
-      "total_repo_updates": 153316,
+      "total_runs": 2558,
+      "total_run_time_seconds": 9146.235635995865,
+      "total_repo_updates": 153485,
       "previous_total_buckets": 226,
       "previous_total_recipes": 3327,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
-      "total_evictions": 111,
+      "total_evictions": 113,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.278217077255249,
-      "last_run_update_time": 2.579756021499634,
+      "last_run_discover_time": 0.6157283782958984,
+      "last_run_update_time": 6.2856605052948,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.8578901290893555,
       "total_unique_recipes": 2930,

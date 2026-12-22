@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
-* [fritzchess.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/fritzchess.json)
-* [monikai.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/monikai.json)
 * [tev.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/tev.json)
-* [dss.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/dss.json)
-* [siril.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/siril.json)
 * [codelite.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/codelite.json)
+* [monikai.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/monikai.json)
+* [fritzchess.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/fritzchess.json)
+* [siril.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/siril.json)
+* [dss.json](https://github.com/TonyZYT2000/scoop-Andromeda/blob/master/bucket/dss.json)

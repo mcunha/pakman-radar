@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [php-imagick.json](https://github.com/daekma/scoop-bucket/blob/main/bucket/php-imagick.json)
-* [php-apcu.json](https://github.com/daekma/scoop-bucket/blob/main/bucket/php-apcu.json)
 * [php-redis.json](https://github.com/daekma/scoop-bucket/blob/main/bucket/php-redis.json)
+* [php-apcu.json](https://github.com/daekma/scoop-bucket/blob/main/bucket/php-apcu.json)

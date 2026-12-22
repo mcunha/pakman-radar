@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
+* [virgo.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/virgo.json)
 * [scoop-completion.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/scoop-completion.json)
-* [hbuilderx.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/hbuilderx.json)
 * [neteasemusic.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/neteasemusic.json)
 * [figma.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/figma.json)
-* [utools.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/utools.json)
-* [virgo.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/virgo.json)
+* [hbuilderx.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/hbuilderx.json)
 * [MyChrome.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/MyChrome.json)
+* [utools.json](https://github.com/uxiew/scoop-fruit/blob/master/bucket/utools.json)

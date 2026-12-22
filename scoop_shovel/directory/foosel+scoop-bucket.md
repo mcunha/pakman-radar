@@ -9,9 +9,9 @@
 
 ## 📦 Recipes (7)
 * [windows-terminal-preview.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/windows-terminal-preview.json)
-* [cq-editor.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/cq-editor.json)
-* [freecad-weekly.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/freecad-weekly.json)
-* [scoop-tray.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/scoop-tray.json)
 * [little-big-mouse-np.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/little-big-mouse-np.json)
+* [cq-editor.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/cq-editor.json)
 * [freecad-linkbranch-stable.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/freecad-linkbranch-stable.json)
 * [freecad-linkbranch-daily.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/freecad-linkbranch-daily.json)
+* [freecad-weekly.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/freecad-weekly.json)
+* [scoop-tray.json](https://github.com/foosel/scoop-bucket/blob/main/bucket/scoop-tray.json)

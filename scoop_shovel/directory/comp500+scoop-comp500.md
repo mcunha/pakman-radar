@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [powdertoy.json](https://github.com/comp500/scoop-comp500/blob/master/powdertoy.json)
 * [cemu.json](https://github.com/comp500/scoop-comp500/blob/master/cemu.json)
 * [famitracker.json](https://github.com/comp500/scoop-comp500/blob/master/famitracker.json)
 * [cemu-shortcut.json](https://github.com/comp500/scoop-comp500/blob/master/cemu-shortcut.json)
+* [cemuhook.json](https://github.com/comp500/scoop-comp500/blob/master/cemuhook.json)
+* [powdertoy.json](https://github.com/comp500/scoop-comp500/blob/master/powdertoy.json)
 * [titledumper.json](https://github.com/comp500/scoop-comp500/blob/master/titledumper.json)
 * [syncplay.json](https://github.com/comp500/scoop-comp500/blob/master/syncplay.json)
-* [cemuhook.json](https://github.com/comp500/scoop-comp500/blob/master/cemuhook.json)
