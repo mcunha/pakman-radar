@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [mpv.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/mpv.json)
-* [grep.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/grep.json)
-* [curl.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/curl.json)
 * [fzf.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/fzf.json)
-* [sed.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/sed.json)
-* [ani-cli.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/ani-cli.json)
+* [mpv.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/mpv.json)
 * [ffmpeg.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/ffmpeg.json)
+* [ani-cli.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/ani-cli.json)
+* [sed.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/sed.json)
+* [curl.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/curl.json)
+* [grep.json](https://github.com/busterdevil9835/ani-cli_direct_scoop/blob/main/bucket/grep.json)

@@ -10,5 +10,5 @@
 ## 📦 Recipes (4)
 * [livego.json](https://github.com/PhyX-Meow/ScoopBucket/blob/main/bucket/livego.json)
 * [DDNS.json](https://github.com/PhyX-Meow/ScoopBucket/blob/main/bucket/DDNS.json)
-* [xysubfilter-with-libass.json](https://github.com/PhyX-Meow/ScoopBucket/blob/main/bucket/xysubfilter-with-libass.json)
 * [vapoursynth-python.json](https://github.com/PhyX-Meow/ScoopBucket/blob/main/bucket/vapoursynth-python.json)
+* [xysubfilter-with-libass.json](https://github.com/PhyX-Meow/ScoopBucket/blob/main/bucket/xysubfilter-with-libass.json)

@@ -211,32 +211,36 @@
     {
       "full_name": "riptide-compute/scoop-bucket",
       "evicted_at": "2026-12-23T17:26:55Z"
+    },
+    {
+      "full_name": "nullpointio/scoop-bucket",
+      "evicted_at": "2026-12-23T23:08:55Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-23T17:29:46Z",
-    "count": 53,
+    "generated_at": "2026-12-23T23:10:02Z",
+    "count": 54,
     "global_metrics": {
-      "total_runs": 2561,
-      "total_run_time_seconds": 360053.59408712387,
-      "total_repo_updates": 176421,
-      "previous_total_buckets": 2177,
+      "total_runs": 2562,
+      "total_run_time_seconds": 360140.803552866,
+      "total_repo_updates": 176510,
+      "previous_total_buckets": 2179,
       "previous_total_recipes": 146297,
-      "bucket_velocity": 0,
+      "bucket_velocity": 2,
       "recipe_velocity": 0,
-      "total_evictions": 112,
+      "total_evictions": 113,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.76163911819458,
-      "last_run_update_time": 176.29140615463257,
+      "last_run_discover_time": 4.150274276733398,
+      "last_run_update_time": 82.23239541053772,
       "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.394062042236328,
+      "cache_size_mb": 11.393912315368652,
       "total_unique_recipes": 34155,
       "auto_update_percentage": 85.4,
       "official_recipes": 65436,
       "community_recipes": 80861,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2152
+      "scoop_buckets": 2154
     }
   }
 }
