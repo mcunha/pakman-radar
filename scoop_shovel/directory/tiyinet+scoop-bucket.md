@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [mengchongcz.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/mengchongcz.json)
-* [yaduohotel.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/yaduohotel.json)
 * [mengchong.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/mengchong.json)
-* [mengchongboss.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/mengchongboss.json)
+* [mengchongcz.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/mengchongcz.json)
 * [geobaping.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/geobaping.json)
+* [mengchongboss.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/mengchongboss.json)
+* [yaduohotel.json](https://github.com/tiyinet/scoop-bucket/blob/main/bucket/yaduohotel.json)

@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [sweepr-cleaner.json](https://github.com/BenCook1996/scoop-sweepr/blob/main/bucket/sweepr-cleaner.json)
 * [sweepr-vpn.json](https://github.com/BenCook1996/scoop-sweepr/blob/main/bucket/sweepr-vpn.json)
+* [sweepr-cleaner.json](https://github.com/BenCook1996/scoop-sweepr/blob/main/bucket/sweepr-cleaner.json)

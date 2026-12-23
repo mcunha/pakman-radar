@@ -207,25 +207,29 @@
     {
       "full_name": "douglaslassance/scoop-bucket",
       "evicted_at": "2026-12-23T10:20:40Z"
+    },
+    {
+      "full_name": "riptide-compute/scoop-bucket",
+      "evicted_at": "2026-12-23T17:26:55Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-23T10:20:57Z",
-    "count": 52,
+    "generated_at": "2026-12-23T17:29:46Z",
+    "count": 53,
     "global_metrics": {
-      "total_runs": 2560,
-      "total_run_time_seconds": 359872.49351477623,
-      "total_repo_updates": 176305,
+      "total_runs": 2561,
+      "total_run_time_seconds": 360053.59408712387,
+      "total_repo_updates": 176421,
       "previous_total_buckets": 2177,
       "previous_total_recipes": 146297,
-      "bucket_velocity": 2,
-      "recipe_velocity": 2,
-      "total_evictions": 111,
+      "bucket_velocity": 0,
+      "recipe_velocity": 0,
+      "total_evictions": 112,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.0043392181396484,
-      "last_run_update_time": 47.31821608543396,
-      "ecosystem_reliability": 88.4,
-      "cache_size_mb": 11.395326614379883,
+      "last_run_discover_time": 3.76163911819458,
+      "last_run_update_time": 176.29140615463257,
+      "ecosystem_reliability": 88.5,
+      "cache_size_mb": 11.394062042236328,
       "total_unique_recipes": 34155,
       "auto_update_percentage": 85.4,
       "official_recipes": 65436,

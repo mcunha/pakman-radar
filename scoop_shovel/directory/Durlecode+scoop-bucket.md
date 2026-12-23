@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [repo-observatory-remote.json](https://github.com/Durlecode/scoop-bucket/blob/main/bucket/repo-observatory-remote.json)
-* [repo-observatory-cli.json](https://github.com/Durlecode/scoop-bucket/blob/main/bucket/repo-observatory-cli.json)
 * [repo-observatory.json](https://github.com/Durlecode/scoop-bucket/blob/main/bucket/repo-observatory.json)
+* [repo-observatory-cli.json](https://github.com/Durlecode/scoop-bucket/blob/main/bucket/repo-observatory-cli.json)

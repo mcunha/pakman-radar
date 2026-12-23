@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
+* [quarto-prerelease.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/quarto-prerelease.json)
 * [MacType.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/MacType.json)
 * [r-release.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/r-release.json)
-* [quarto-prerelease.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/quarto-prerelease.json)
+* [positron-prerelease.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/positron-prerelease.json)
 * [rtools.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/rtools.json)
 * [rstudio-preview.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/rstudio-preview.json)
-* [positron-prerelease.json](https://github.com/wtbxsjy/mattress/blob/master/bucket/positron-prerelease.json)

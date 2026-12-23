@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [dcd.json](https://github.com/mouflon-jp/mouflon-scoop-bucket/blob/main/bucket/dcd.json)
-* [serve-d.json](https://github.com/mouflon-jp/mouflon-scoop-bucket/blob/main/bucket/serve-d.json)
 * [llvm-env.json](https://github.com/mouflon-jp/mouflon-scoop-bucket/blob/main/bucket/llvm-env.json)
+* [serve-d.json](https://github.com/mouflon-jp/mouflon-scoop-bucket/blob/main/bucket/serve-d.json)
