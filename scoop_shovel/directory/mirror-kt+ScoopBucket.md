@@ -9,6 +9,6 @@
 
 ## 📦 Recipes (4)
 * [sqlite3def.json](https://github.com/mirror-kt/ScoopBucket/blob/main/bucket/sqlite3def.json)
-* [mysqldef.json](https://github.com/mirror-kt/ScoopBucket/blob/main/bucket/mysqldef.json)
 * [psqldef.json](https://github.com/mirror-kt/ScoopBucket/blob/main/bucket/psqldef.json)
+* [mysqldef.json](https://github.com/mirror-kt/ScoopBucket/blob/main/bucket/mysqldef.json)
 * [mssqldef.json](https://github.com/mirror-kt/ScoopBucket/blob/main/bucket/mssqldef.json)

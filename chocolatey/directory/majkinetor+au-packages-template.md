@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [prey.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/prey/prey.nuspec)
-* [librecad.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/librecad/librecad.nuspec)
 * [less.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/less/less.nuspec)
+* [prey.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/prey/prey.nuspec)
 * [copyq.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/copyq/copyq.nuspec)
+* [librecad.nuspec](https://github.com/majkinetor/au-packages-template/blob/master/librecad/librecad.nuspec)

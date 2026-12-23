@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [pencilprojectportable.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/pencilprojectportable.json)
-* [UltimateWindowsTweaker.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/UltimateWindowsTweaker.json)
 * [lintalist.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/lintalist.json)
-* [SlickRun.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/SlickRun.json)
+* [UltimateWindowsTweaker.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/UltimateWindowsTweaker.json)
+* [pencilprojectportable.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/pencilprojectportable.json)
+* [MemPad.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/MemPad.json)
 * [freefilesync.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/freefilesync.json)
 * [winsetview.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/winsetview.json)
-* [MemPad.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/MemPad.json)
+* [SlickRun.json](https://github.com/JesseRacine/myscoop/blob/main/bucket/SlickRun.json)

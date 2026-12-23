@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
-* [xivbackup.json](https://github.com/Lomeli12/ScoopBucket/blob/master/xivbackup.json)
 * [launchyqt.json](https://github.com/Lomeli12/ScoopBucket/blob/master/launchyqt.json)
+* [deadman-switch-launcher.json](https://github.com/Lomeli12/ScoopBucket/blob/master/deadman-switch-launcher.json)
+* [xivbackup.json](https://github.com/Lomeli12/ScoopBucket/blob/master/xivbackup.json)
 * [wxMEdit.json](https://github.com/Lomeli12/ScoopBucket/blob/master/wxMEdit.json)
 * [ffmt.json](https://github.com/Lomeli12/ScoopBucket/blob/master/ffmt.json)
-* [deadman-switch-launcher.json](https://github.com/Lomeli12/ScoopBucket/blob/master/deadman-switch-launcher.json)
 * [pulseaudio.json](https://github.com/Lomeli12/ScoopBucket/blob/master/pulseaudio.json)

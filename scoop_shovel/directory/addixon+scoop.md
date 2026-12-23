@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [powerplatformcli.json](https://github.com/addixon/scoop/blob/main/bucket/powerplatformcli.json)
-* [pixlet.json](https://github.com/addixon/scoop/blob/main/bucket/pixlet.json)
 * [xrmtoolbox-sql4cds.json](https://github.com/addixon/scoop/blob/main/bucket/xrmtoolbox-sql4cds.json)
-* [jabradirect.json](https://github.com/addixon/scoop/blob/main/bucket/jabradirect.json)
 * [muteme.json](https://github.com/addixon/scoop/blob/main/bucket/muteme.json)
+* [pixlet.json](https://github.com/addixon/scoop/blob/main/bucket/pixlet.json)
+* [jabradirect.json](https://github.com/addixon/scoop/blob/main/bucket/jabradirect.json)
+* [powerplatformcli.json](https://github.com/addixon/scoop/blob/main/bucket/powerplatformcli.json)

@@ -9,8 +9,8 @@
 
 ## 📦 Recipes (6)
 * [scip.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/scip.json)
-* [libminizinc.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/libminizinc.json)
-* [ctsTraffic.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/ctsTraffic.json)
 * [bflat.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/bflat.json)
-* [pin.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/pin.json)
+* [ctsTraffic.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/ctsTraffic.json)
 * [dhall.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/dhall.json)
+* [pin.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/pin.json)
+* [libminizinc.json](https://github.com/gkantsidis/scoop-public-bucket/blob/master/bucket/libminizinc.json)

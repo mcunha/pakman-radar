@@ -8,12 +8,12 @@
 
 
 ## 📦 Recipes (9)
-* [qq.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/qq.json)
-* [neteasemusic.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/neteasemusic.json)
 * [firefox.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/firefox.json)
-* [chrome.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/chrome.json)
-* [besttrace.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/besttrace.json)
+* [neteasemusic.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/neteasemusic.json)
 * [docker.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/docker.json)
-* [pandownload.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/pandownload.json)
 * [wechat.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/wechat.json)
+* [pandownload.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/pandownload.json)
+* [chrome.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/chrome.json)
 * [centbrowser.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/centbrowser.json)
+* [qq.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/qq.json)
+* [besttrace.json](https://github.com/chatterzhao/Scoop-bucket-cn/blob/master/bucket/besttrace.json)

@@ -203,32 +203,36 @@
     {
       "full_name": "svkoh/scoop-bucket",
       "evicted_at": "2026-12-22T22:07:14Z"
+    },
+    {
+      "full_name": "douglaslassance/scoop-bucket",
+      "evicted_at": "2026-12-23T10:20:40Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-23T02:31:50Z",
-    "count": 51,
+    "generated_at": "2026-12-23T10:20:57Z",
+    "count": 52,
     "global_metrics": {
-      "total_runs": 2559,
-      "total_run_time_seconds": 359821.0924196243,
-      "total_repo_updates": 175909,
-      "previous_total_buckets": 2175,
-      "previous_total_recipes": 146295,
+      "total_runs": 2560,
+      "total_run_time_seconds": 359872.49351477623,
+      "total_repo_updates": 176305,
+      "previous_total_buckets": 2177,
+      "previous_total_recipes": 146297,
       "bucket_velocity": 2,
-      "recipe_velocity": 8,
-      "total_evictions": 110,
+      "recipe_velocity": 2,
+      "total_evictions": 111,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.552750825881958,
-      "last_run_update_time": 26.831278324127197,
-      "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.391441345214844,
-      "total_unique_recipes": 34153,
+      "last_run_discover_time": 3.0043392181396484,
+      "last_run_update_time": 47.31821608543396,
+      "ecosystem_reliability": 88.4,
+      "cache_size_mb": 11.395326614379883,
+      "total_unique_recipes": 34155,
       "auto_update_percentage": 85.4,
       "official_recipes": 65436,
-      "community_recipes": 80859,
+      "community_recipes": 80861,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2150
+      "scoop_buckets": 2152
     }
   }
 }
