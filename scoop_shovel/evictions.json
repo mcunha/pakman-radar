@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "pingu6/Athena",
-      "evicted_at": "2026-09-23T23:46:11Z"
-    },
-    {
       "full_name": "orkcom-tech/scoop-bucket",
       "evicted_at": "2026-09-26T07:48:50Z"
     },
@@ -210,29 +206,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-22T22:09:09Z",
-    "count": 52,
+    "generated_at": "2026-12-23T02:31:50Z",
+    "count": 51,
     "global_metrics": {
-      "total_runs": 2558,
-      "total_run_time_seconds": 359790.6881737709,
-      "total_repo_updates": 175827,
-      "previous_total_buckets": 2173,
-      "previous_total_recipes": 146287,
-      "bucket_velocity": -2,
-      "recipe_velocity": -2,
+      "total_runs": 2559,
+      "total_run_time_seconds": 359821.0924196243,
+      "total_repo_updates": 175909,
+      "previous_total_buckets": 2175,
+      "previous_total_recipes": 146295,
+      "bucket_velocity": 2,
+      "recipe_velocity": 8,
       "total_evictions": 110,
       "total_api_retries": 2,
-      "last_run_discover_time": 3.03757381439209,
-      "last_run_update_time": 162.63661909103394,
+      "last_run_discover_time": 2.552750825881958,
+      "last_run_update_time": 26.831278324127197,
       "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.39088249206543,
-      "total_unique_recipes": 34146,
+      "cache_size_mb": 11.391441345214844,
+      "total_unique_recipes": 34153,
       "auto_update_percentage": 85.4,
       "official_recipes": 65436,
-      "community_recipes": 80851,
-      "stale_buckets": 515,
+      "community_recipes": 80859,
+      "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2148
+      "scoop_buckets": 2150
     }
   }
 }
