@@ -830,7 +830,7 @@
         "scoop-bucket-autoupdate",
         "scoop-buckets"
       ],
-      "last_checked": "2026-12-20T22:31:47Z",
+      "last_checked": "2026-12-24T17:49:39Z",
       "pushed_at": "2026-12-18T20:38:05Z",
       "archived": false,
       "disabled": false,
@@ -1078,7 +1078,7 @@
         "bucket/xnconvert-aoks.json"
       ],
       "checkver_count": 239,
-      "consecutive_failures": 338,
+      "consecutive_failures": 339,
       "probe_success_rate": 1.0,
       "valid_probes": 3,
       "total_probes": 3,
@@ -1104,7 +1104,7 @@
       "topics": [
         "scoop-bucket"
       ],
-      "last_checked": "2026-12-20T18:33:13Z",
+      "last_checked": "2026-12-24T17:49:22Z",
       "pushed_at": "2026-12-19T14:36:17Z",
       "archived": false,
       "disabled": false,
@@ -1224,7 +1224,7 @@
         "bucket/ipaex-mincho-ttf.json"
       ],
       "checkver_count": 113,
-      "consecutive_failures": 225,
+      "consecutive_failures": 226,
       "probe_success_rate": 1.0,
       "valid_probes": 3,
       "total_probes": 3,
@@ -1554,7 +1554,7 @@
       "unique_count": 47,
       "uniqueness_ratio": 1.0,
       "auto_update_percentage": 2.13,
-      "final_score": 169.60911105402934,
+      "final_score": 169.5543165334814,
       "current_rank": 132,
       "rank_velocity": 0,
       "previous_rank": 132,
@@ -1713,9 +1713,9 @@
       "uniqueness_ratio": 1.0,
       "auto_update_percentage": 100.0,
       "final_score": 167.92962094733642,
-      "current_rank": 136,
-      "rank_velocity": 0,
-      "previous_rank": 136,
+      "current_rank": 135,
+      "rank_velocity": 1,
+      "previous_rank": 135,
       "is_scoop_official": false,
       "is_scoop_known": false,
       "is_shovel_official": false,
@@ -1800,29 +1800,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-24T10:45:51Z",
+    "generated_at": "2026-12-24T17:51:33Z",
     "count": 10,
     "global_metrics": {
-      "total_runs": 2564,
-      "total_run_time_seconds": 360286.33696103096,
-      "total_repo_updates": 176699,
-      "previous_total_buckets": 2181,
-      "previous_total_recipes": 146285,
+      "total_runs": 2565,
+      "total_run_time_seconds": 360421.05764627457,
+      "total_repo_updates": 176788,
+      "previous_total_buckets": 2180,
+      "previous_total_recipes": 146284,
       "bucket_velocity": -1,
-      "recipe_velocity": -19,
-      "total_evictions": 114,
+      "recipe_velocity": -1,
+      "total_evictions": 115,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.7945475578308105,
-      "last_run_update_time": 122.9333667755127,
-      "ecosystem_reliability": 88.4,
-      "cache_size_mb": 11.397948265075684,
-      "total_unique_recipes": 34161,
+      "last_run_discover_time": 0.2335188388824463,
+      "last_run_update_time": 133.39217472076416,
+      "ecosystem_reliability": 88.5,
+      "cache_size_mb": 11.393184661865234,
+      "total_unique_recipes": 34160,
       "auto_update_percentage": 85.4,
       "official_recipes": 65428,
-      "community_recipes": 80857,
+      "community_recipes": 80856,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2156
+      "scoop_buckets": 2155
     }
   }
 }
