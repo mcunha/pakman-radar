@@ -218,29 +218,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-23T23:10:02Z",
+    "generated_at": "2026-12-24T03:25:20Z",
     "count": 54,
     "global_metrics": {
-      "total_runs": 2562,
-      "total_run_time_seconds": 360140.803552866,
-      "total_repo_updates": 176510,
-      "previous_total_buckets": 2179,
-      "previous_total_recipes": 146297,
-      "bucket_velocity": 2,
-      "recipe_velocity": 0,
+      "total_runs": 2563,
+      "total_run_time_seconds": 360159.6371676922,
+      "total_repo_updates": 176593,
+      "previous_total_buckets": 2182,
+      "previous_total_recipes": 146304,
+      "bucket_velocity": 3,
+      "recipe_velocity": 7,
       "total_evictions": 113,
       "total_api_retries": 2,
-      "last_run_discover_time": 4.150274276733398,
-      "last_run_update_time": 82.23239541053772,
+      "last_run_discover_time": 2.7903029918670654,
+      "last_run_update_time": 15.12180757522583,
       "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.393912315368652,
-      "total_unique_recipes": 34155,
+      "cache_size_mb": 11.39787769317627,
+      "total_unique_recipes": 34161,
       "auto_update_percentage": 85.4,
       "official_recipes": 65436,
-      "community_recipes": 80861,
+      "community_recipes": 80868,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2154
+      "scoop_buckets": 2157
     }
   }
 }

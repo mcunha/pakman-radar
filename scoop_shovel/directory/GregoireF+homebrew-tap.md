@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
+* [kiwa.json](https://github.com/GregoireF/homebrew-tap/blob/main/bucket/kiwa.json)
 * [addlicense.json](https://github.com/GregoireF/homebrew-tap/blob/main/bucket/addlicense.json)
 * [ship.json](https://github.com/GregoireF/homebrew-tap/blob/main/bucket/ship.json)
-* [kiwa.json](https://github.com/GregoireF/homebrew-tap/blob/main/bucket/kiwa.json)
