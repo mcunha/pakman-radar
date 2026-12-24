@@ -219,23 +219,27 @@
     {
       "full_name": "nullpointio/scoop-bucket",
       "evicted_at": "2026-12-23T23:08:55Z"
+    },
+    {
+      "full_name": "zeemanz/my-bucket",
+      "evicted_at": "2026-12-24T10:43:54Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-24T03:25:37Z",
-    "count": 55,
+    "generated_at": "2026-12-24T10:46:13Z",
+    "count": 56,
     "global_metrics": {
-      "total_runs": 2563,
-      "total_run_time_seconds": 44712.27368187904,
-      "total_repo_updates": 85310,
+      "total_runs": 2564,
+      "total_run_time_seconds": 44727.938187122345,
+      "total_repo_updates": 85342,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
-      "total_evictions": 117,
+      "total_evictions": 118,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.2051410675048828,
-      "last_run_update_time": 10.226724863052368,
+      "last_run_discover_time": 0.328519344329834,
+      "last_run_update_time": 15.314261674880981,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.924896240234375,
       "total_unique_recipes": 1873,
