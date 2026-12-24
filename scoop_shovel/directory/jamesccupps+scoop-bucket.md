@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [slate.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/slate.json)
-* [netsentinel.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/netsentinel.json)
-* [protectpanes.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/protectpanes.json)
-* [noteforge.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/noteforge.json)
-* [hvac-network-scanner.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/hvac-network-scanner.json)
 * [unifistockwatcher.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/unifistockwatcher.json)
+* [slate.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/slate.json)
+* [protectpanes.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/protectpanes.json)
+* [netsentinel.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/netsentinel.json)
+* [hvac-network-scanner.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/hvac-network-scanner.json)
+* [noteforge.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/noteforge.json)
 * [pingerplot.json](https://github.com/jamesccupps/scoop-bucket/blob/main/bucket/pingerplot.json)

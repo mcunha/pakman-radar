@@ -10,7 +10,7 @@
 ## 📦 Recipes (6)
 * [Sarasa-Mono-SC.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/Sarasa-Mono-SC.json)
 * [juliaup.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/juliaup.json)
+* [quarto.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/quarto.json)
 * [miktex.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/miktex.json)
 * [graphviz.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/graphviz.json)
 * [mise.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/mise.json)
-* [quarto.json](https://github.com/Juemuren/ScoopBucket/blob/main/bucket/quarto.json)
