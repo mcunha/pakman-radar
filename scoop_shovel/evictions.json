@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "orkcom-tech/scoop-bucket",
-      "evicted_at": "2026-09-26T07:48:50Z"
-    },
-    {
       "full_name": "ShihaoShenCreator/ScoopBucket",
       "evicted_at": "2026-09-26T17:15:18Z"
     },
@@ -226,29 +222,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-25T03:12:07Z",
-    "count": 56,
+    "generated_at": "2026-12-25T10:44:02Z",
+    "count": 55,
     "global_metrics": {
-      "total_runs": 2567,
-      "total_run_time_seconds": 360457.12968444824,
-      "total_repo_updates": 176950,
-      "previous_total_buckets": 2180,
-      "previous_total_recipes": 146284,
-      "bucket_velocity": 0,
-      "recipe_velocity": 0,
+      "total_runs": 2568,
+      "total_run_time_seconds": 360480.1345386505,
+      "total_repo_updates": 177057,
+      "previous_total_buckets": 2181,
+      "previous_total_recipes": 146285,
+      "bucket_velocity": 1,
+      "recipe_velocity": 1,
       "total_evictions": 115,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.21287846565246582,
-      "last_run_update_time": 21.05868887901306,
-      "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.393487930297852,
-      "total_unique_recipes": 34160,
+      "last_run_discover_time": 2.6330392360687256,
+      "last_run_update_time": 19.706759214401245,
+      "ecosystem_reliability": 88.6,
+      "cache_size_mb": 11.39579963684082,
+      "total_unique_recipes": 34161,
       "auto_update_percentage": 85.4,
       "official_recipes": 65428,
-      "community_recipes": 80856,
+      "community_recipes": 80857,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2155
+      "scoop_buckets": 2156
     }
   }
 }
