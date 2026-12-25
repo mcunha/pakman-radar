@@ -1,14 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "ShihaoShenCreator/ScoopBucket",
-      "evicted_at": "2026-09-26T17:15:18Z"
-    },
-    {
-      "full_name": "abyssmemes/scoop-bucket",
-      "evicted_at": "2026-09-26T17:15:18Z"
-    },
-    {
       "full_name": "belleradh/birdbucket",
       "evicted_at": "2026-09-27T22:17:24Z"
     },
@@ -222,29 +214,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-25T10:44:02Z",
-    "count": 55,
+    "generated_at": "2026-12-25T17:51:27Z",
+    "count": 53,
     "global_metrics": {
-      "total_runs": 2568,
-      "total_run_time_seconds": 360480.1345386505,
-      "total_repo_updates": 177057,
-      "previous_total_buckets": 2181,
-      "previous_total_recipes": 146285,
-      "bucket_velocity": 1,
-      "recipe_velocity": 1,
+      "total_runs": 2569,
+      "total_run_time_seconds": 360498.3444430828,
+      "total_repo_updates": 177144,
+      "previous_total_buckets": 2183,
+      "previous_total_recipes": 146298,
+      "bucket_velocity": 2,
+      "recipe_velocity": 13,
       "total_evictions": 115,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.6330392360687256,
-      "last_run_update_time": 19.706759214401245,
-      "ecosystem_reliability": 88.6,
-      "cache_size_mb": 11.39579963684082,
-      "total_unique_recipes": 34161,
-      "auto_update_percentage": 85.4,
+      "last_run_discover_time": 2.4881231784820557,
+      "last_run_update_time": 14.821974277496338,
+      "ecosystem_reliability": 88.7,
+      "cache_size_mb": 11.398645401000977,
+      "total_unique_recipes": 34174,
+      "auto_update_percentage": 85.39,
       "official_recipes": 65428,
-      "community_recipes": 80857,
+      "community_recipes": 80870,
       "stale_buckets": 516,
       "shovel_buckets": 25,
-      "scoop_buckets": 2156
+      "scoop_buckets": 2158
     }
   }
 }
