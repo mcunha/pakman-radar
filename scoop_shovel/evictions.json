@@ -211,25 +211,29 @@
     {
       "full_name": "8-Sync-Dev/scoop-zus",
       "evicted_at": "2026-12-24T17:49:20Z"
+    },
+    {
+      "full_name": "Kosthi/scoop-bucket",
+      "evicted_at": "2026-12-25T23:02:16Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-25T17:51:27Z",
-    "count": 53,
+    "generated_at": "2026-12-25T23:02:25Z",
+    "count": 54,
     "global_metrics": {
-      "total_runs": 2569,
-      "total_run_time_seconds": 360498.3444430828,
-      "total_repo_updates": 177144,
+      "total_runs": 2570,
+      "total_run_time_seconds": 360515.4680263996,
+      "total_repo_updates": 177233,
       "previous_total_buckets": 2183,
       "previous_total_recipes": 146298,
-      "bucket_velocity": 2,
-      "recipe_velocity": 13,
-      "total_evictions": 115,
+      "bucket_velocity": 0,
+      "recipe_velocity": 0,
+      "total_evictions": 116,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.4881231784820557,
-      "last_run_update_time": 14.821974277496338,
-      "ecosystem_reliability": 88.7,
-      "cache_size_mb": 11.398645401000977,
+      "last_run_discover_time": 2.7151477336883545,
+      "last_run_update_time": 13.7230384349823,
+      "ecosystem_reliability": 88.8,
+      "cache_size_mb": 11.400690078735352,
       "total_unique_recipes": 34174,
       "auto_update_percentage": 85.39,
       "official_recipes": 65428,

@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [sdo.json](https://github.com/scrape-do/scoop-bucket/blob/main/bucket/sdo.json)
 * [sdo-mcp.json](https://github.com/scrape-do/scoop-bucket/blob/main/bucket/sdo-mcp.json)
+* [sdo.json](https://github.com/scrape-do/scoop-bucket/blob/main/bucket/sdo.json)
