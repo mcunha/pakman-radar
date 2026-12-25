@@ -8,12 +8,12 @@
 
 
 ## 📦 Recipes (9)
+* [assetstudiomod-cli.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/assetstudiomod-cli.json)
+* [crystaldiskinfo-aoi.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/crystaldiskinfo-aoi.json)
 * [assetstudiomod-gui.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/assetstudiomod-gui.json)
+* [osfmount.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/osfmount.json)
+* [xxhsum.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/xxhsum.json)
+* [miacode.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/miacode.json)
 * [crystaldiskinfo-kureikei.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/crystaldiskinfo-kureikei.json)
 * [crystaldiskinfo-shizuku.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/crystaldiskinfo-shizuku.json)
 * [majdatax.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/majdatax.json)
-* [crystaldiskinfo-aoi.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/crystaldiskinfo-aoi.json)
-* [miacode.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/miacode.json)
-* [assetstudiomod-cli.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/assetstudiomod-cli.json)
-* [xxhsum.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/xxhsum.json)
-* [osfmount.json](https://github.com/r0x5a/scoop-bucket/blob/master/bucket/osfmount.json)
