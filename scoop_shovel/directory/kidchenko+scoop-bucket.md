@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [cafe.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/cafe.json)
-* [luz.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/luz.json)
-* [sonus.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/sonus.json)
-* [cantos.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/cantos.json)
 * [cota.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/cota.json)
 * [suavez.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/suavez.json)
+* [cantos.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/cantos.json)
+* [cafe.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/cafe.json)
+* [sonus.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/sonus.json)
+* [luz.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/luz.json)
 * [porta.json](https://github.com/kidchenko/scoop-bucket/blob/master/bucket/porta.json)
