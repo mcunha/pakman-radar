@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
+* [msvc-sysroot-trcrsired.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/msvc-sysroot-trcrsired.json)
 * [clice.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/clice.json)
+* [llvm-trcrsired.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/llvm-trcrsired.json)
 * [decompiler.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/decompiler.json)
 * [repkg.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/repkg.json)
-* [msvc-sysroot-trcrsired.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/msvc-sysroot-trcrsired.json)
 * [gcc-trcrsired.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/gcc-trcrsired.json)
-* [llvm-trcrsired.json](https://github.com/SwingURM/scoop_bucket/blob/master/bucket/llvm-trcrsired.json)
