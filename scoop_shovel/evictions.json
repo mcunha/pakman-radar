@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "riki-yokoyama/scoop-bucket",
-      "evicted_at": "2026-09-28T22:07:30Z"
-    },
-    {
       "full_name": "quardbreak/scoop-bucket",
       "evicted_at": "2026-10-04T17:38:48Z"
     },
@@ -210,22 +206,22 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-27T19:55:28Z",
-    "count": 52,
+    "generated_at": "2026-12-28T00:00:58Z",
+    "count": 51,
     "global_metrics": {
-      "total_runs": 2577,
-      "total_run_time_seconds": 360990.8228440285,
-      "total_repo_updates": 177936,
+      "total_runs": 2578,
+      "total_run_time_seconds": 361013.1772387028,
+      "total_repo_updates": 178029,
       "previous_total_buckets": 2226,
       "previous_total_recipes": 146418,
-      "bucket_velocity": 6,
-      "recipe_velocity": 11,
+      "bucket_velocity": 0,
+      "recipe_velocity": 0,
       "total_evictions": 116,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.430324077606201,
-      "last_run_update_time": 183.63040781021118,
-      "ecosystem_reliability": 89.0,
-      "cache_size_mb": 11.43128490447998,
+      "last_run_discover_time": 0.21607351303100586,
+      "last_run_update_time": 20.714842557907104,
+      "ecosystem_reliability": 88.9,
+      "cache_size_mb": 11.433043479919434,
       "total_unique_recipes": 34274,
       "auto_update_percentage": 85.38,
       "official_recipes": 65433,
