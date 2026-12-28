@@ -203,32 +203,40 @@
     {
       "full_name": "Kosthi/scoop-bucket",
       "evicted_at": "2026-12-25T23:02:16Z"
+    },
+    {
+      "full_name": "Sauzze/scoop-bucket",
+      "evicted_at": "2026-12-28T06:51:55Z"
+    },
+    {
+      "full_name": "gettimbre/scoop-bucket",
+      "evicted_at": "2026-12-28T06:51:59Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-28T00:00:58Z",
-    "count": 51,
+    "generated_at": "2026-12-28T06:52:53Z",
+    "count": 53,
     "global_metrics": {
-      "total_runs": 2578,
-      "total_run_time_seconds": 361013.1772387028,
-      "total_repo_updates": 178029,
-      "previous_total_buckets": 2226,
-      "previous_total_recipes": 146418,
-      "bucket_velocity": 0,
-      "recipe_velocity": 0,
-      "total_evictions": 116,
+      "total_runs": 2579,
+      "total_run_time_seconds": 361086.93121027946,
+      "total_repo_updates": 178147,
+      "previous_total_buckets": 2224,
+      "previous_total_recipes": 146415,
+      "bucket_velocity": -2,
+      "recipe_velocity": -3,
+      "total_evictions": 118,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.21607351303100586,
-      "last_run_update_time": 20.714842557907104,
-      "ecosystem_reliability": 88.9,
-      "cache_size_mb": 11.433043479919434,
-      "total_unique_recipes": 34274,
+      "last_run_discover_time": 0.9623842239379883,
+      "last_run_update_time": 71.67248797416687,
+      "ecosystem_reliability": 89.0,
+      "cache_size_mb": 11.427371978759766,
+      "total_unique_recipes": 34271,
       "auto_update_percentage": 85.38,
       "official_recipes": 65433,
-      "community_recipes": 80985,
-      "stale_buckets": 516,
+      "community_recipes": 80982,
+      "stale_buckets": 517,
       "shovel_buckets": 25,
-      "scoop_buckets": 2201
+      "scoop_buckets": 2199
     }
   }
 }

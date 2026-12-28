@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [cue-office.json](https://github.com/Sophon-LLC/scoop-bucket/blob/main/bucket/cue-office.json)
 * [cue.json](https://github.com/Sophon-LLC/scoop-bucket/blob/main/bucket/cue.json)
+* [cue-office.json](https://github.com/Sophon-LLC/scoop-bucket/blob/main/bucket/cue-office.json)

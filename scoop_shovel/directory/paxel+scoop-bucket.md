@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [lazy-svn.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/lazy-svn.json)
-* [multigit.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/multigit.json)
-* [wiptracker.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/wiptracker.json)
-* [dedup.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/dedup.json)
 * [oldbrainfix.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/oldbrainfix.json)
 * [whiteboxed.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/whiteboxed.json)
+* [multigit.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/multigit.json)
 * [catlog.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/catlog.json)
+* [dedup.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/dedup.json)
+* [wiptracker.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/wiptracker.json)
+* [lazy-svn.json](https://github.com/paxel/scoop-bucket/blob/summer/bucket/lazy-svn.json)

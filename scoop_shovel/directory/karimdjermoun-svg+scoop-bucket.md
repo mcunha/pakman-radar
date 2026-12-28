@@ -9,7 +9,7 @@
 
 ## 📦 Recipes (5)
 * [scriptvouch.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/scriptvouch.json)
-* [dmarcpulse.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/dmarcpulse.json)
+* [signetroom.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/signetroom.json)
 * [eaapulse.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/eaapulse.json)
 * [verisbom.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/verisbom.json)
-* [signetroom.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/signetroom.json)
+* [dmarcpulse.json](https://github.com/karimdjermoun-svg/scoop-bucket/blob/main/bucket/dmarcpulse.json)

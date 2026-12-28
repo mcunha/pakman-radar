@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [vacuumtube.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/vacuumtube.json)
-* [helium-browser.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/helium-browser.json)
+* [inter-font.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/inter-font.json)
 * [winhance.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/winhance.json)
-* [stremio-kai.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/stremio-kai.json)
-* [clickpaste.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/clickpaste.json)
 * [zen-browser.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/zen-browser.json)
 * [browser-tamer.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/browser-tamer.json)
-* [inter-font.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/inter-font.json)
+* [helium-browser.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/helium-browser.json)
+* [stremio-kai.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/stremio-kai.json)
+* [vacuumtube.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/vacuumtube.json)
+* [clickpaste.json](https://github.com/fahim-ahmed05/scoop-bucket/blob/master/bucket/clickpaste.json)
