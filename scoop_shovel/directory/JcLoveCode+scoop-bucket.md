@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [cmm-plus.json](https://github.com/JcLoveCode/scoop-bucket/blob/main/bucket/cmm-plus.json)
-* [cc-switch.json](https://github.com/JcLoveCode/scoop-bucket/blob/main/bucket/cc-switch.json)
 * [hello.json](https://github.com/JcLoveCode/scoop-bucket/blob/main/bucket/hello.json)
+* [cc-switch.json](https://github.com/JcLoveCode/scoop-bucket/blob/main/bucket/cc-switch.json)

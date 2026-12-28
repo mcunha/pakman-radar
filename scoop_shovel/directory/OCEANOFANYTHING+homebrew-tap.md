@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [sysview.json](https://github.com/OCEANOFANYTHING/homebrew-tap/blob/main/bucket/sysview.json)
 * [shouting-toad.json](https://github.com/OCEANOFANYTHING/homebrew-tap/blob/main/bucket/shouting-toad.json)
 * [fussybowerbird.json](https://github.com/OCEANOFANYTHING/homebrew-tap/blob/main/bucket/fussybowerbird.json)
+* [sysview.json](https://github.com/OCEANOFANYTHING/homebrew-tap/blob/main/bucket/sysview.json)

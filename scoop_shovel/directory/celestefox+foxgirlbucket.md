@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [tkmm.json](https://github.com/celestefox/foxgirlbucket/blob/trunk/bucket/tkmm.json)
-* [age-plugin-yubikey.json](https://github.com/celestefox/foxgirlbucket/blob/trunk/bucket/age-plugin-yubikey.json)
 * [thide.json](https://github.com/celestefox/foxgirlbucket/blob/trunk/bucket/thide.json)
+* [age-plugin-yubikey.json](https://github.com/celestefox/foxgirlbucket/blob/trunk/bucket/age-plugin-yubikey.json)
