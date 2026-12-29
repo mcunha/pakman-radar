@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [delta-monopoly.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/delta-monopoly.json)
+* [capcut.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/capcut.json)
 * [version-peek.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/version-peek.json)
+* [delta-monopoly.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/delta-monopoly.json)
 * [pixpin.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/pixpin.json)
 * [killerpdf.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/killerpdf.json)
-* [capcut.json](https://github.com/hanson722722-afk/scoop-tool-library/blob/main/capcut.json)
