@@ -345,7 +345,7 @@
         "powershell"
       ],
       "last_checked": "2026-06-06T09:13:25Z",
-      "pushed_at": "2026-12-21T14:05:10Z",
+      "pushed_at": "2026-12-28T17:10:14Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -647,7 +647,7 @@
         "hacktoberfest"
       ],
       "last_checked": "2026-04-28T19:19:09Z",
-      "pushed_at": "2026-12-26T00:06:28Z",
+      "pushed_at": "2026-12-29T00:06:22Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -788,7 +788,7 @@
         "chocolatey-packages"
       ],
       "last_checked": "2026-04-27T21:50:03Z",
-      "pushed_at": "2026-12-21T15:05:39Z",
+      "pushed_at": "2026-12-29T15:06:23Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -1034,7 +1034,7 @@
         "manual-packages"
       ],
       "last_checked": "2026-04-28T19:19:08Z",
-      "pushed_at": "2026-12-23T12:11:40Z",
+      "pushed_at": "2026-12-28T18:15:19Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -1331,7 +1331,7 @@
         "chocolatey-packages"
       ],
       "last_checked": "2026-04-27T15:14:20Z",
-      "pushed_at": "2026-12-23T20:50:04Z",
+      "pushed_at": "2026-12-29T09:23:14Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -1400,7 +1400,7 @@
         "chocolatey-packages"
       ],
       "last_checked": "2026-06-03T06:05:10Z",
-      "pushed_at": "2026-12-23T16:08:54Z",
+      "pushed_at": "2026-12-29T00:08:32Z",
       "archived": false,
       "disabled": false,
       "entries": [
@@ -1456,22 +1456,22 @@
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-29T18:09:22Z",
+    "generated_at": "2026-12-29T23:46:29Z",
     "count": 10,
     "global_metrics": {
-      "total_runs": 2583,
-      "total_run_time_seconds": 9256.193123340607,
-      "total_repo_updates": 154971,
+      "total_runs": 2584,
+      "total_run_time_seconds": 9261.553400754929,
+      "total_repo_updates": 155030,
       "previous_total_buckets": 226,
       "previous_total_recipes": 3327,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
       "total_evictions": 121,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.2473137378692627,
-      "last_run_update_time": 2.4089503288269043,
+      "last_run_discover_time": 3.20954966545105,
+      "last_run_update_time": 2.122335910797119,
       "ecosystem_reliability": 100.0,
-      "cache_size_mb": 0.860051155090332,
+      "cache_size_mb": 0.8600568771362305,
       "total_unique_recipes": 2930,
       "auto_update_percentage": 36.01,
       "official_recipes": 481,
