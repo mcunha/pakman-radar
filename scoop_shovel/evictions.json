@@ -211,32 +211,36 @@
     {
       "full_name": "gettimbre/scoop-bucket",
       "evicted_at": "2026-12-28T06:51:59Z"
+    },
+    {
+      "full_name": "raoliaoyuan/scoop-locifind",
+      "evicted_at": "2026-12-30T15:18:16Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-30T06:43:38Z",
-    "count": 53,
+    "generated_at": "2026-12-30T15:18:23Z",
+    "count": 54,
     "global_metrics": {
-      "total_runs": 2585,
-      "total_run_time_seconds": 361288.1637568474,
-      "total_repo_updates": 178756,
-      "previous_total_buckets": 2229,
-      "previous_total_recipes": 146447,
-      "bucket_velocity": 3,
-      "recipe_velocity": 6,
-      "total_evictions": 118,
+      "total_runs": 2586,
+      "total_run_time_seconds": 361310.8004012108,
+      "total_repo_updates": 178856,
+      "previous_total_buckets": 2228,
+      "previous_total_recipes": 146446,
+      "bucket_velocity": -1,
+      "recipe_velocity": -1,
+      "total_evictions": 119,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.964445114135742,
-      "last_run_update_time": 18.02864694595337,
-      "ecosystem_reliability": 88.8,
-      "cache_size_mb": 11.433988571166992,
-      "total_unique_recipes": 34284,
+      "last_run_discover_time": 3.873415470123291,
+      "last_run_update_time": 17.713273286819458,
+      "ecosystem_reliability": 88.9,
+      "cache_size_mb": 11.43461799621582,
+      "total_unique_recipes": 34283,
       "auto_update_percentage": 85.39,
       "official_recipes": 65434,
-      "community_recipes": 81013,
+      "community_recipes": 81012,
       "stale_buckets": 518,
       "shovel_buckets": 25,
-      "scoop_buckets": 2204
+      "scoop_buckets": 2203
     }
   }
 }
