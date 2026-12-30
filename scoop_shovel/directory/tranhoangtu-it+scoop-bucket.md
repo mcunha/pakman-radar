@@ -8,8 +8,8 @@
 
 
 ## 📦 Recipes (5)
-* [phiguard.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/phiguard.json)
-* [dicomguard.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/dicomguard.json)
 * [clawleak.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/clawleak.json)
-* [twokey.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/twokey.json)
+* [phiguard.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/phiguard.json)
 * [kvguard.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/kvguard.json)
+* [dicomguard.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/dicomguard.json)
+* [twokey.json](https://github.com/tranhoangtu-it/scoop-bucket/blob/main/bucket/twokey.json)

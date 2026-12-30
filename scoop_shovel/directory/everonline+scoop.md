@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
-* [lumo.json](https://github.com/everonline/scoop/blob/main/bucket/lumo.json)
 * [lumo-code.json](https://github.com/everonline/scoop/blob/main/bucket/lumo-code.json)
+* [lumo.json](https://github.com/everonline/scoop/blob/main/bucket/lumo.json)
 * [bulwark.json](https://github.com/everonline/scoop/blob/main/bucket/bulwark.json)
