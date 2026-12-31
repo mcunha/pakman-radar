@@ -215,23 +215,27 @@
     {
       "full_name": "raoliaoyuan/scoop-locifind",
       "evicted_at": "2026-12-30T15:18:16Z"
+    },
+    {
+      "full_name": "LeonardoWL037/scoop-bucket",
+      "evicted_at": "2026-12-31T11:11:34Z"
     }
   ],
   "metadata": {
-    "generated_at": "2026-12-31T02:50:40Z",
-    "count": 54,
+    "generated_at": "2026-12-31T11:11:50Z",
+    "count": 55,
     "global_metrics": {
-      "total_runs": 2588,
-      "total_run_time_seconds": 45076.97367668152,
-      "total_repo_updates": 86111,
+      "total_runs": 2589,
+      "total_run_time_seconds": 45086.81489777565,
+      "total_repo_updates": 86143,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
-      "total_evictions": 123,
+      "total_evictions": 124,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.9672677516937256,
-      "last_run_update_time": 16.556085348129272,
+      "last_run_discover_time": 0.1630268096923828,
+      "last_run_update_time": 9.661387920379639,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.9358692169189453,
       "total_unique_recipes": 1873,
