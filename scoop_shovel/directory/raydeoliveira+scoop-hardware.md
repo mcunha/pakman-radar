@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [gcodeguard.json](https://github.com/raydeoliveira/scoop-hardware/blob/main/bucket/gcodeguard.json)
 * [uvcpipe.json](https://github.com/raydeoliveira/scoop-hardware/blob/main/bucket/uvcpipe.json)
+* [gcodeguard.json](https://github.com/raydeoliveira/scoop-hardware/blob/main/bucket/gcodeguard.json)

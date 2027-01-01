@@ -223,25 +223,29 @@
     {
       "full_name": "arthi-arumugam-git/scoop-caelo",
       "evicted_at": "2027-01-01T17:33:57Z"
+    },
+    {
+      "full_name": "Londopy/scoop-bucket",
+      "evicted_at": "2027-01-01T23:49:29Z"
     }
   ],
   "metadata": {
-    "generated_at": "2027-01-01T17:34:42Z",
-    "count": 56,
+    "generated_at": "2027-01-01T23:52:18Z",
+    "count": 57,
     "global_metrics": {
-      "total_runs": 2593,
-      "total_run_time_seconds": 45137.33827447891,
-      "total_repo_updates": 86271,
+      "total_runs": 2594,
+      "total_run_time_seconds": 45148.0696182251,
+      "total_repo_updates": 86303,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
-      "total_evictions": 125,
+      "total_evictions": 126,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.20550179481506348,
-      "last_run_update_time": 11.917842626571655,
+      "last_run_discover_time": 0.5382311344146729,
+      "last_run_update_time": 10.178871393203735,
       "ecosystem_reliability": 100.0,
-      "cache_size_mb": 0.9359464645385742,
+      "cache_size_mb": 0.9360275268554688,
       "total_unique_recipes": 1873,
       "auto_update_percentage": 0.0,
       "official_recipes": 4970,

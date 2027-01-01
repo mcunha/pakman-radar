@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [ns-runasdate.json](https://github.com/mattia72/scoop/blob/main/bucket/ns-runasdate.json)
-* [autohotkey-portable.json](https://github.com/mattia72/scoop/blob/main/bucket/autohotkey-portable.json)
 * [mousewithoutborders.json](https://github.com/mattia72/scoop/blob/main/bucket/mousewithoutborders.json)
-* [flicflac.json](https://github.com/mattia72/scoop/blob/main/bucket/flicflac.json)
-* [graniteditor-pre.json](https://github.com/mattia72/scoop/blob/main/bucket/graniteditor-pre.json)
 * [graniteditor.json](https://github.com/mattia72/scoop/blob/main/bucket/graniteditor.json)
+* [autohotkey-portable.json](https://github.com/mattia72/scoop/blob/main/bucket/autohotkey-portable.json)
+* [ns-runasdate.json](https://github.com/mattia72/scoop/blob/main/bucket/ns-runasdate.json)
+* [graniteditor-pre.json](https://github.com/mattia72/scoop/blob/main/bucket/graniteditor-pre.json)
+* [flicflac.json](https://github.com/mattia72/scoop/blob/main/bucket/flicflac.json)
 * [search-ripgrep-ui.json](https://github.com/mattia72/scoop/blob/main/bucket/search-ripgrep-ui.json)

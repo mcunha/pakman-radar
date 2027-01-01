@@ -8,12 +8,12 @@
 
 
 ## 📦 Recipes (9)
-* [BG3ModManager.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/BG3ModManager.json)
-* [Lumafly.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/Lumafly.json)
+* [Equibop.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/Equibop.json)
 * [disenchanter.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/disenchanter.json)
-* [LeagueAutoAccept.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/LeagueAutoAccept.json)
 * [NexusMods.App.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/NexusMods.App.json)
+* [Lumafly.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/Lumafly.json)
 * [Deceive.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/Deceive.json)
+* [BG3ModManager.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/BG3ModManager.json)
 * [vencord-installer-cli.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/vencord-installer-cli.json)
 * [eza.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/eza.json)
-* [Equibop.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/Equibop.json)
+* [LeagueAutoAccept.json](https://github.com/LaurinSorgend/LaurinsStuff/blob/master/bucket/LeagueAutoAccept.json)
