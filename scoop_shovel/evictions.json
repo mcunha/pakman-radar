@@ -219,32 +219,36 @@
     {
       "full_name": "LeonardoWL037/scoop-bucket",
       "evicted_at": "2026-12-31T11:11:34Z"
+    },
+    {
+      "full_name": "arthi-arumugam-git/scoop-caelo",
+      "evicted_at": "2027-01-01T17:33:57Z"
     }
   ],
   "metadata": {
-    "generated_at": "2027-01-01T08:30:59Z",
-    "count": 55,
+    "generated_at": "2027-01-01T17:34:28Z",
+    "count": 56,
     "global_metrics": {
-      "total_runs": 2592,
-      "total_run_time_seconds": 361606.6800158024,
-      "total_repo_updates": 179414,
-      "previous_total_buckets": 2233,
-      "previous_total_recipes": 146460,
-      "bucket_velocity": 0,
-      "recipe_velocity": 0,
-      "total_evictions": 120,
+      "total_runs": 2593,
+      "total_run_time_seconds": 361651.3391048908,
+      "total_repo_updates": 179507,
+      "previous_total_buckets": 2232,
+      "previous_total_recipes": 146459,
+      "bucket_velocity": -1,
+      "recipe_velocity": -1,
+      "total_evictions": 121,
       "total_api_retries": 2,
-      "last_run_discover_time": 1.021817684173584,
-      "last_run_update_time": 17.49417519569397,
-      "ecosystem_reliability": 88.5,
-      "cache_size_mb": 11.435674667358398,
-      "total_unique_recipes": 34294,
-      "auto_update_percentage": 85.39,
+      "last_run_discover_time": 0.20222234725952148,
+      "last_run_update_time": 43.433093309402466,
+      "ecosystem_reliability": 88.6,
+      "cache_size_mb": 11.435239791870117,
+      "total_unique_recipes": 34293,
+      "auto_update_percentage": 85.38,
       "official_recipes": 65434,
-      "community_recipes": 81026,
+      "community_recipes": 81025,
       "stale_buckets": 518,
       "shovel_buckets": 25,
-      "scoop_buckets": 2208
+      "scoop_buckets": 2207
     }
   }
 }
