@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [crossly-buyer.json](https://github.com/crossly-dev/homebrew-tap/blob/main/bucket/crossly-buyer.json)
 * [crossly.json](https://github.com/crossly-dev/homebrew-tap/blob/main/bucket/crossly.json)
+* [crossly-buyer.json](https://github.com/crossly-dev/homebrew-tap/blob/main/bucket/crossly-buyer.json)

@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [chowder.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/chowder.json)
+* [toastie.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/toastie.json)
 * [brisket.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/brisket.json)
 * [buffet.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/buffet.json)
-* [toastie.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/toastie.json)
+* [chowder.json](https://github.com/aogunwoolu/scoop-buffet/blob/main/bucket/chowder.json)

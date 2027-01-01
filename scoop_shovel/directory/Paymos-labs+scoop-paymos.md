@@ -9,5 +9,5 @@
 
 ## 📦 Recipes (3)
 * [paymos-cli.json](https://github.com/Paymos-labs/scoop-paymos/blob/main/bucket/paymos-cli.json)
-* [paymos-cpp-sdk.json](https://github.com/Paymos-labs/scoop-paymos/blob/main/bucket/paymos-cpp-sdk.json)
 * [paymos-mcp.json](https://github.com/Paymos-labs/scoop-paymos/blob/main/bucket/paymos-mcp.json)
+* [paymos-cpp-sdk.json](https://github.com/Paymos-labs/scoop-paymos/blob/main/bucket/paymos-cpp-sdk.json)

@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [ai-export.json](https://github.com/bevry-vibes/scoop-bucket/blob/main/bucket/ai-export.json)
 * [agent-detect.json](https://github.com/bevry-vibes/scoop-bucket/blob/main/bucket/agent-detect.json)
+* [ai-export.json](https://github.com/bevry-vibes/scoop-bucket/blob/main/bucket/ai-export.json)
