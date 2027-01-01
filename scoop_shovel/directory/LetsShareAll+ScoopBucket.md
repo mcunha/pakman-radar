@@ -8,9 +8,9 @@
 
 
 ## 📦 Recipes (6)
-* [PiliPlus.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/PiliPlus.json)
-* [ja-netfilter.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ja-netfilter.json)
-* [ptr.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ptr.json)
-* [lx-music-desktop-beta.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop-beta.json)
 * [lx-music-desktop.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop.json)
+* [ja-netfilter.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ja-netfilter.json)
 * [Kazumi.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/Kazumi.json)
+* [ptr.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/ptr.json)
+* [PiliPlus.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/PiliPlus.json)
+* [lx-music-desktop-beta.json](https://github.com/LetsShareAll/ScoopBucket/blob/main/bucket/lx-music-desktop-beta.json)

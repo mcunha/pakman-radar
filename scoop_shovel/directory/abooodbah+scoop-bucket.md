@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
+* [leanrows.json](https://github.com/abooodbah/scoop-bucket/blob/main/bucket/leanrows.json)
 * [leandoc.json](https://github.com/abooodbah/scoop-bucket/blob/main/bucket/leandoc.json)
 * [leanmark.json](https://github.com/abooodbah/scoop-bucket/blob/main/bucket/leanmark.json)
-* [leanrows.json](https://github.com/abooodbah/scoop-bucket/blob/main/bucket/leanrows.json)
