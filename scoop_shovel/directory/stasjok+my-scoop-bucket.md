@@ -8,10 +8,10 @@
 
 
 ## 📦 Recipes (7)
-* [totalcommander.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/totalcommander.json)
 * [foobar2000-portable.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/foobar2000-portable.json)
-* [duplicati.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/duplicati.json)
-* [virt-viewer.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/virt-viewer.json)
 * [lavfilters.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/lavfilters.json)
+* [totalcommander.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/totalcommander.json)
+* [virt-viewer.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/virt-viewer.json)
+* [duplicati.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/duplicati.json)
 * [trillian.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/trillian.json)
 * [openconnect-gui.json](https://github.com/stasjok/my-scoop-bucket/blob/master/bucket/openconnect-gui.json)

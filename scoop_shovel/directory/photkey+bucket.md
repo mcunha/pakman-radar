@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [arke.json](https://github.com/photkey/bucket/blob/main/bucket/arke.json)
-* [sidelight.json](https://github.com/photkey/bucket/blob/main/bucket/sidelight.json)
-* [cliproxyapi.json](https://github.com/photkey/bucket/blob/main/bucket/cliproxyapi.json)
 * [removebg.json](https://github.com/photkey/bucket/blob/main/bucket/removebg.json)
+* [cliproxyapi.json](https://github.com/photkey/bucket/blob/main/bucket/cliproxyapi.json)
+* [sidelight.json](https://github.com/photkey/bucket/blob/main/bucket/sidelight.json)
+* [arke.json](https://github.com/photkey/bucket/blob/main/bucket/arke.json)
