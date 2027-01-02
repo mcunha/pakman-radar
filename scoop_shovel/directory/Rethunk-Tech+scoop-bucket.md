@@ -8,7 +8,7 @@
 
 
 ## 📦 Recipes (4)
-* [gate.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/gate.json)
-* [mortar.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/mortar.json)
 * [format-dispatch.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/format-dispatch.json)
+* [gate.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/gate.json)
 * [rgit.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/rgit.json)
+* [mortar.json](https://github.com/Rethunk-Tech/scoop-bucket/blob/main/bucket/mortar.json)

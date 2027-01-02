@@ -8,6 +8,6 @@
 
 
 ## 📦 Recipes (3)
+* [openpencil.json](https://github.com/ZSeven-W/scoop-op-studio/blob/main/bucket/openpencil.json)
 * [op.json](https://github.com/ZSeven-W/scoop-op-studio/blob/main/bucket/op.json)
 * [op-studio.json](https://github.com/ZSeven-W/scoop-op-studio/blob/main/bucket/op-studio.json)
-* [openpencil.json](https://github.com/ZSeven-W/scoop-op-studio/blob/main/bucket/openpencil.json)

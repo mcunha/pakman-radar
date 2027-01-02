@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "quardbreak/scoop-bucket",
-      "evicted_at": "2026-10-04T17:38:48Z"
-    },
-    {
       "full_name": "hankitools/scoop-bucket",
       "evicted_at": "2026-10-06T21:41:03Z"
     },
@@ -234,29 +230,29 @@
     }
   ],
   "metadata": {
-    "generated_at": "2027-01-02T14:39:05Z",
-    "count": 58,
+    "generated_at": "2027-01-02T20:08:34Z",
+    "count": 57,
     "global_metrics": {
-      "total_runs": 2596,
-      "total_run_time_seconds": 361961.5559153557,
-      "total_repo_updates": 179754,
-      "previous_total_buckets": 2235,
-      "previous_total_recipes": 146477,
-      "bucket_velocity": 5,
-      "recipe_velocity": 24,
+      "total_runs": 2597,
+      "total_run_time_seconds": 361978.36433410645,
+      "total_repo_updates": 179830,
+      "previous_total_buckets": 2241,
+      "previous_total_recipes": 146483,
+      "bucket_velocity": 6,
+      "recipe_velocity": 6,
       "total_evictions": 123,
       "total_api_retries": 2,
-      "last_run_discover_time": 2.6927261352539062,
-      "last_run_update_time": 15.108257532119751,
+      "last_run_discover_time": 2.7070751190185547,
+      "last_run_update_time": 13.127202033996582,
       "ecosystem_reliability": 88.6,
-      "cache_size_mb": 11.436893463134766,
-      "total_unique_recipes": 34299,
+      "cache_size_mb": 11.44600772857666,
+      "total_unique_recipes": 34304,
       "auto_update_percentage": 85.39,
       "official_recipes": 65437,
-      "community_recipes": 81040,
-      "stale_buckets": 519,
+      "community_recipes": 81046,
+      "stale_buckets": 520,
       "shovel_buckets": 25,
-      "scoop_buckets": 2210
+      "scoop_buckets": 2216
     }
   }
 }

@@ -1,10 +1,6 @@
 {
   "evictions": [
     {
-      "full_name": "quardbreak/scoop-bucket",
-      "evicted_at": "2026-10-04T17:38:48Z"
-    },
-    {
       "full_name": "hankitools/scoop-bucket",
       "evicted_at": "2026-10-06T21:41:03Z"
     },
@@ -234,20 +230,20 @@
     }
   ],
   "metadata": {
-    "generated_at": "2027-01-02T14:39:23Z",
-    "count": 58,
+    "generated_at": "2027-01-02T20:08:57Z",
+    "count": 57,
     "global_metrics": {
-      "total_runs": 2596,
-      "total_run_time_seconds": 45171.453909635544,
-      "total_repo_updates": 86367,
+      "total_runs": 2597,
+      "total_run_time_seconds": 45188.58689785004,
+      "total_repo_updates": 86399,
       "previous_total_buckets": 10,
       "previous_total_recipes": 6305,
       "bucket_velocity": 0,
       "recipe_velocity": 0,
       "total_evictions": 127,
       "total_api_retries": 2,
-      "last_run_discover_time": 0.2719738483428955,
-      "last_run_update_time": 12.260642766952515,
+      "last_run_discover_time": 0.19465899467468262,
+      "last_run_update_time": 16.907776832580566,
       "ecosystem_reliability": 100.0,
       "cache_size_mb": 0.9361677169799805,
       "total_unique_recipes": 1873,
