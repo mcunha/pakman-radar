@@ -8,5 +8,5 @@
 
 
 ## 📦 Recipes (2)
-* [switchconfigapp.json](https://github.com/247it/scoop-bucket/blob/master/bucket/switchconfigapp.json)
 * [upsmonitor.json](https://github.com/247it/scoop-bucket/blob/master/bucket/upsmonitor.json)
+* [switchconfigapp.json](https://github.com/247it/scoop-bucket/blob/master/bucket/switchconfigapp.json)

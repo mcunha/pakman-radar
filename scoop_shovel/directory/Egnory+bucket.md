@@ -8,11 +8,11 @@
 
 
 ## 📦 Recipes (8)
-* [splayer.json](https://github.com/Egnory/bucket/blob/main/bucket/splayer.json)
-* [gf2.json](https://github.com/Egnory/bucket/blob/main/bucket/gf2.json)
-* [gfa.json](https://github.com/Egnory/bucket/blob/main/bucket/gfa.json)
 * [assetstudio.json](https://github.com/Egnory/bucket/blob/main/bucket/assetstudio.json)
 * [moonlight.json](https://github.com/Egnory/bucket/blob/main/bucket/moonlight.json)
-* [7zip.json](https://github.com/Egnory/bucket/blob/main/bucket/7zip.json)
-* [massigra.json](https://github.com/Egnory/bucket/blob/main/bucket/massigra.json)
+* [gfa.json](https://github.com/Egnory/bucket/blob/main/bucket/gfa.json)
+* [gf2.json](https://github.com/Egnory/bucket/blob/main/bucket/gf2.json)
+* [splayer.json](https://github.com/Egnory/bucket/blob/main/bucket/splayer.json)
 * [venera.json](https://github.com/Egnory/bucket/blob/main/bucket/venera.json)
+* [massigra.json](https://github.com/Egnory/bucket/blob/main/bucket/massigra.json)
+* [7zip.json](https://github.com/Egnory/bucket/blob/main/bucket/7zip.json)
